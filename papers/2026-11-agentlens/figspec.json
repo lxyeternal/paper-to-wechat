@@ -1,0 +1,10 @@
+[
+ {"page": 1, "bbox": [70, 48, 542, 184], "out": "assets/header.png", "dpi": 240},
+ {"page": 3, "bbox": [310, 50, 565, 280], "out": "assets/fig/fig1-akg-example.png"},
+ {"page": 4, "bbox": [46, 52, 566, 198], "out": "assets/fig/fig2-workflow.png"},
+ {"page": 8, "bbox": [46, 78, 566, 175], "out": "assets/result/table1-results.png"},
+ {"page": 8, "bbox": [46, 214, 566, 540], "out": "assets/result/table2-cves.png"},
+ {"page": 9, "bbox": [56, 86, 292, 132], "out": "assets/result/table3-compare.png"},
+ {"page": 9, "bbox": [312, 47, 562, 184], "out": "assets/result/fig3-ablation.png"},
+ {"page": 11, "bbox": [59, 46, 552, 340], "out": "assets/fig/fig4-ssrf-case.png"}
+]

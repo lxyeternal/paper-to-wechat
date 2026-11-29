@@ -1,0 +1,67 @@
+{
+ "title": "5个编程Agent，挖出12个CVE",
+ "body": "README 里写一个「API 文档地址」，让 Aider 读配置、写函数、测连通性，它就去请求了云服务器的元数据地址，那里放着临时凭据。这是 CVE-2026-10177。\n\n南洋理工王晓峰团队的 AgentLens，在 Aider、Cline、Roo-Code 等 5 个 2.4 万星以上的编程 Agent 里，验证了 44 个漏洞，12 个已分配 CVE。\n\n🧠 核心想法\n弱点不等于漏洞。一个弱点要算数，得满足三条：外部入口能走到它，能顺着工作流传到危险操作，沿途护栏拦不住。所以审计 Agent 是个「找路」问题。\n\n🛠 怎么做\n· 建图：组件当节点，调用和数据流当边，再贴上弱点和护栏（人工确认、字符过滤、路径限制）\n· 找路：从 README、MCP 返回等入口，搜到执行命令、读写文件等危险操作\n· 生成任务：载荷包装成正常开发需求，拆成最多 5 轮对话，一步步把 Agent 引过去\n· 验证：在原版 Agent 里真跑，看有没有真的违规\n\n🔗 那个 SSRF 怎么连起来的\n单看每个弱点都不严重：提取 URL 不校验地址，爬虫不限制目标。路上其实有护栏，会问用户「Add URL to the chat?」，但确认框不告诉你这个地址指向哪里。看起来像文档链接，谁都会点同意。\n\n📊 关键发现\n1️⃣ 静态扫描报得多，不一定成立。Agent Audit 扫 Langflow，验证成立 0 个，还把测试文件里的假密钥当成泄露\n2️⃣ 找到调用链不等于走得过去。AgentFuzz 在 Aider 上找到 171 条链，生成 30 条测试，0 条走到危险函数\n3️⃣ 图是关键。拿掉审计图，Aider 上从 8 个掉到 2 个；拿掉多轮任务或护栏信息，都只剩 4 个\n4️⃣ 攻击面全是 Agent 会读的东西：README 指令、看不见的 HTML 注释、被投毒的代码注释、恶意 MCP 返回。还有一种更隐蔽：给一份「编码规范」，Agent 照着写出带 SQL 注入的代码\n\n💡 一句话\n编程 Agent 最大的问题还是分不清哪些是指令，哪些只是它读到的材料。\n\n⚠️ 局限\n还是预印本，只测了编程 Agent；没有完整标准答案，不知道漏了多少；部分漏洞需要用户点一次同意\n\n📄 arXiv 2611.34380",
+ "tags": [
+  "AI安全",
+  "AIAgent",
+  "编程助手",
+  "网络安全",
+  "漏洞挖掘",
+  "提示词注入",
+  "论文分享"
+ ],
+ "collection": "AI Agent 安全",
+ "pages": [
+  [
+   {
+    "fig": "assets/header.png"
+   },
+   {
+    "fig": "assets/result/table3-compare.png",
+    "caption": "同样两个目标，验证成立的漏洞数：AgentLens 远超两个前作"
+   },
+   {
+    "fig": "assets/result/fig3-ablation.png",
+    "clip": [
+     0,
+     0,
+     0.55,
+     1
+    ],
+    "caption": "拿掉审计图只剩 2 个，路比弱点更重要"
+   }
+  ],
+  [
+   {
+    "fig": "assets/fig/fig4-ssrf-case.png",
+    "clip": [
+     0.435,
+     0,
+     1,
+     1
+    ],
+    "caption": "Aider SSRF：审计路径上的弱点和护栏，加四轮伪装成开发任务的对话"
+   }
+  ],
+  [
+   {
+    "fig": "assets/result/table2-cves.png",
+    "caption": "12 个 CVE：README、HTML 注释、代码注释、MCP 返回都是投递渠道"
+   },
+   {
+    "fig": "assets/result/table1-results.png",
+    "caption": "5 个 Agent 从 3.8 万到 38.6 万行，每个约 40 分钟"
+   }
+  ],
+  [
+   {
+    "fig": "assets/fig/fig2-workflow.png",
+    "caption": "三步：建审计图、找路径生成载荷、多轮场景验证"
+   },
+   {
+    "fig": "assets/fig/fig1-akg-example.png",
+    "caption": "图上一个节点：弱点（关掉校验）+ 护栏（非空检查、人工确认）"
+   }
+  ]
+ ]
+}
