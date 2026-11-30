@@ -16,7 +16,7 @@
       50,
       62,
       574,
-      680
+      698
     ],
     "out": "assets/fig/table1-taxonomy.png",
     "dpi": 220
@@ -52,6 +52,17 @@
       560
     ],
     "out": "assets/result/fig3-cowork.png",
+    "dpi": 220
+  },
+  {
+    "page": 8,
+    "bbox": [
+      316,
+      446,
+      560,
+      514
+    ],
+    "out": "assets/result/fig4-codex.png",
     "dpi": 220
   }
 ]
