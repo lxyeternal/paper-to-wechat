@@ -1,0 +1,134 @@
+[
+ {
+  "page": 1,
+  "bbox": [
+   45,
+   48,
+   567,
+   202
+  ],
+  "out": "assets/header.png",
+  "dpi": 240
+ },
+ {
+  "page": 2,
+  "bbox": [
+   48,
+   48,
+   302,
+   227
+  ],
+  "out": "assets/fig/fig1-issue-visible.png",
+  "dpi": 240
+ },
+ {
+  "page": 2,
+  "bbox": [
+   46,
+   423,
+   304,
+   503
+  ],
+  "out": "assets/fig/listing1-gemini-hidden.png",
+  "dpi": 240
+ },
+ {
+  "page": 4,
+  "bbox": [
+   48,
+   48,
+   300,
+   212
+  ],
+  "out": "assets/fig/fig2-pipeline.png",
+  "dpi": 220
+ },
+ {
+  "page": 8,
+  "bbox": [
+   48,
+   206,
+   302,
+   308
+  ],
+  "out": "assets/result/fig3-categories.png",
+  "dpi": 240
+ },
+ {
+  "page": 9,
+  "bbox": [
+   311,
+   122,
+   564,
+   177.2
+  ],
+  "out": "assets/fig/listing2-codex.png",
+  "dpi": 240
+ },
+ {
+  "page": 9,
+  "bbox": [
+   311,
+   394.5,
+   564,
+   441.8
+  ],
+  "out": "assets/fig/listing3-kings-herald.png",
+  "dpi": 240
+ },
+ {
+  "page": 9,
+  "bbox": [
+   311,
+   582.7,
+   564,
+   622
+  ],
+  "out": "assets/fig/listing4-agent-framework.png",
+  "dpi": 240
+ },
+ {
+  "page": 10,
+  "bbox": [
+   49,
+   84,
+   563,
+   375
+  ],
+  "out": "assets/result/table9-taxonomy.png",
+  "dpi": 220
+ },
+ {
+  "page": 13,
+  "bbox": [
+   318,
+   172,
+   560,
+   338
+  ],
+  "out": "assets/result/fig4-trend.png",
+  "dpi": 220
+ },
+ {
+  "page": 16,
+  "bbox": [
+   56,
+   121,
+   293,
+   205
+  ],
+  "out": "assets/result/table16-replay.png",
+  "dpi": 240
+ },
+ {
+  "page": 11,
+  "bbox": [
+   126,
+   86,
+   483,
+   361
+  ],
+  "out": "assets/result/table10-attacks.png",
+  "dpi": 220
+ }
+]
