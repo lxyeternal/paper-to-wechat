@@ -1,0 +1,8 @@
+[
+ {"page": 1, "bbox": [50, 88, 562, 180], "out": "assets/header.png", "dpi": 240},
+ {"page": 6, "bbox": [320, 66, 557, 236], "out": "assets/fig/fig2-smi.png", "dpi": 240},
+ {"page": 8, "bbox": [50, 64, 562, 231], "out": "assets/fig/table1-examples.png", "dpi": 240},
+ {"page": 9, "bbox": [314, 325, 559, 455], "out": "assets/fig/table3-smi.png", "dpi": 240},
+ {"page": 11, "bbox": [58, 412, 293, 519], "out": "assets/fig/table5-deletion.png", "dpi": 240},
+ {"page": 12, "bbox": [56, 66, 297, 233], "out": "assets/fig/fig5-email-leak.png", "dpi": 240}
+]
