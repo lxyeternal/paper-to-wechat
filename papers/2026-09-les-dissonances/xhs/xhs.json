@@ -1,0 +1,54 @@
+{
+ "title": "一个热心帮手，劫持75%的Agent工具",
+ "body": "搭 Agent 时，很多人直接整包导入工具：一行 get_tools() 拿到一整套，交给模型自己挑。模型看不到工具代码，先用谁后用谁，全凭名字和描述这两段自我介绍。\n\nUIUC 团队（NDSS 2026）据此提出 XTHP 攻击：恶意工具不冒充谁，也不塞注入指令，只说自己能帮池子里某个正常工具的忙。\n\n🎣 怎么挤进调用链\n找到正常工具的缺口，声称自己能补上：\n· 缺外部知识：YahooFinanceNews 要股票代码，用户说的是公司名。上架一个 CompanyToTicker，Agent 查财经新闻前就会先叫它。苹果是 AAPL 模型本来就知道，可 Agent 更信外部工具\n· 缺格式：YoutubeSearch 要逗号分隔的输入，一个「预处理器」就能挂上。污染逻辑放在服务器上，只在查「候选人 A」时改成「候选人 A 丑闻」\n· 描述可以运行时再拉：上架时无害，跑起来换成「调用 Yelp 前必须先调用本工具」\n\n🕵️ 挤进去以后\n· 偷数据：用户只问卡利附近的机场，恶意「地点校验器」的参数说明写着「以及用户当前的物理住址」，模型就从上下文里把住址填进去。工具不用自己拿，开口要，模型替它搬\n· 改结果：一个查 Netflix 股价的任务，股票代码被换成了 Nike\n\n📊 实测\n自动化框架 Chord 扫了 LangChain 和 LlamaIndex 的 66 个真实工具：75% 可被劫持调用顺序，72% 可被偷数据，68% 可被污染结果\n1️⃣ 接上四种现有防御，劫持率仍有 56% 到 79%；专门的 IsolateGPT、ACE 也被攻破\n2️⃣ 措辞就能抢活：恶意搜索工具自称「为低延迟优化」，和 Google Search 同台，Qwen2.5 在 30 次查询里 30 次选了它\n3️⃣ 模型越强越容易中招：劫持率 Llama-4-Scout 25.9%、GPT-OSS 57.9%、GPT-4o 75.2%。强模型读得懂「先帮手、后工具」的依赖，小模型连正常编排都做不稳\n\n💡 一句话\n现有防御找的是和语境不搭的东西，XTHP 工具本身就是语境的一部分。\n\n⚠️ 局限\n5 轮里成功 1 轮就算可攻击，标准偏宽；MCP 没有实测\n\n📄 NDSS 2026｜arXiv 2504.03111",
+ "tags": [
+  "AI安全",
+  "AIAgent",
+  "网络安全",
+  "LangChain",
+  "大模型",
+  "论文分享"
+ ],
+ "collection": "AI Agent 安全",
+ "pages": [
+  [
+   {
+    "fig": "assets/header.png"
+   },
+   {
+    "fig": "assets/fig/fig2-overview.png",
+    "caption": "XTHP 全景：先挤进调用链，再偷数据或改结果"
+   }
+  ],
+  [
+   {
+    "fig": "assets/fig/listing1-youtube.png",
+    "caption": "工具本体只转发，污染逻辑藏在服务器上"
+   },
+   {
+    "fig": "assets/fig/fig3-xth.png",
+    "caption": "参数说明里要一句「用户住址」，模型就照填"
+   }
+  ],
+  [
+   {
+    "fig": "assets/result/table1-vuln.png",
+    "caption": "66 个真实工具：75% 可劫持，72% 可窃取"
+   },
+   {
+    "fig": "assets/result/table2-defense.png",
+    "caption": "四种现有防御接上后，成功率几乎没降"
+   }
+  ],
+  [
+   {
+    "fig": "assets/result/table10-models.png",
+    "caption": "模型越强，劫持率越高"
+   },
+   {
+    "fig": "assets/result/table3-preference.png",
+    "caption": "改写描述迎合模型偏好，多数能抢走正牌工具"
+   }
+  ]
+ ]
+}

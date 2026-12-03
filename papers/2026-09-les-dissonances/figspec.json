@@ -1,4 +1,5 @@
 [
+  {"page": 1, "bbox": [45, 48, 567, 147], "out": "assets/header.png", "dpi": 240},
   {"page": 4, "bbox": [58, 50, 292, 231], "out": "assets/fig/fig2-overview.png"},
   {"page": 4, "bbox": [312, 134, 565, 277], "out": "assets/fig/listing1-youtube.png"},
   {"page": 9, "bbox": [55, 50, 296, 292], "out": "assets/fig/fig3-xth.png"},
