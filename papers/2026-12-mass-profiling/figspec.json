@@ -1,0 +1,10 @@
+[
+ {"page": 1, "bbox": [60, 104, 552, 202], "out": "assets/header.png", "dpi": 240},
+ {"page": 2, "bbox": [100, 68, 512, 350], "out": "assets/fig/fig1-findings.png", "dpi": 240},
+ {"page": 3, "bbox": [68, 68, 545, 326], "out": "assets/fig/fig2-cost.png", "dpi": 240},
+ {"page": 4, "bbox": [78, 68, 540, 258], "out": "assets/fig/fig3-girlfriend.png", "dpi": 240},
+ {"page": 11, "bbox": [69, 210, 543, 378], "out": "assets/fig/fig9a-address.png", "dpi": 240},
+ {"page": 12, "bbox": [69, 114, 543, 422], "out": "assets/fig/fig10ab-maiden-git.png", "dpi": 240},
+ {"page": 12, "bbox": [69, 428, 543, 617], "out": "assets/fig/fig10c-reddit.png", "dpi": 240},
+ {"page": 13, "bbox": [69, 182, 543, 287], "out": "assets/fig/fig11-cat.png", "dpi": 240}
+]
