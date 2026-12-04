@@ -6,7 +6,7 @@
 
 软件供应链安全 × AI Agent 安全｜S&P · CCS · USENIX Security · NDSS · ICSE · FSE
 
-![single papers](https://img.shields.io/badge/单篇解读-59-2B4EFF)
+![single papers](https://img.shields.io/badge/单篇解读-60-2B4EFF)
 ![roundups](https://img.shields.io/badge/会议盘点-18-E5383B)
 ![platforms](https://img.shields.io/badge/同步发布-公众号%20%7C%20小红书-07C160)
 ![driven by](https://img.shields.io/badge/driven%20by-Claude%20Code-D97706)
@@ -51,10 +51,11 @@
 <!-- PAPER-INDEX:START -->
 
 <details open>
-<summary><b>🤖 AI Agent 安全</b>（41 篇）</summary>
+<summary><b>🤖 AI Agent 安全</b>（42 篇）</summary>
 
 | 时间 | 会议 | 论文 | 看点 | 解读 |
 |---|---|---|---|---|
+| 2026-12 | arXiv 2026 | [Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills](https://arxiv.org/abs/2611.30932) | 78%的Skill生来带病 · 依赖CVE真可达仅3% · 换掉shell成功率降九成 | [原稿](papers/2026-12-skill-supply-chain/article.md) |
 | 2026-12 | arXiv 2026 | [Who Is Prompt-Injecting Coding Agents? An Empirical Study of Hidden AI-Directed Text on GitHub](https://arxiv.org/abs/2611.28763) | 1.43亿条找出2281处 · 攻击专挑大厂分诊Agent · 自家编排标记四月涨五倍 | [原稿](papers/2026-12-github-hidden-ipi/article.md) |
 | 2026-11 | arXiv 2026 | [Say Shibboleth: Fingerprinting the LLMs and Harnesses Behind Agentic Attacks](https://arxiv.org/abs/2611.12386) | 15个模型识别准确率九成 · 提示注入问身份0次成功 · 让它撒谎仍77%能认出 | [原稿](papers/2026-11-shibboleth/article.md) |
 | 2026-11 | ACM CCS 2026 | [PriMobiBench: Characterizing Visual Privacy Leakage in VLM-Driven Mobile GUI Agents](https://arxiv.org/abs/2609.13873) | 屏幕隐私被读出82.5% · 画像还原率近七成 · 遮挡后泄露降一半 | [原稿](papers/2026-11-primobibench/article.md) |

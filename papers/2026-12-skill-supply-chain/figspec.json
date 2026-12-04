@@ -1,0 +1,12 @@
+[
+ {"page": 1, "bbox": [80, 108, 532, 203], "out": "assets/header.png", "dpi": 240},
+ {"page": 3, "bbox": [68, 64, 280, 288], "out": "assets/fig/fig1-exposure.png", "dpi": 240},
+ {"page": 6, "bbox": [102, 64, 510, 228], "out": "assets/fig/fig4-funnel.png", "dpi": 240},
+ {"page": 9, "bbox": [102, 64, 510, 153], "out": "assets/result/fig10-born-vuln.png", "dpi": 240},
+ {"page": 9, "bbox": [314, 204, 560, 274], "out": "assets/fig/listing1-exec.png", "dpi": 240},
+ {"page": 10, "bbox": [50, 204, 294, 290], "out": "assets/fig/listing2-ossystem.png", "dpi": 240},
+ {"page": 12, "bbox": [102, 190, 510, 287], "out": "assets/result/fig12-dep-reach.png", "dpi": 240},
+ {"page": 13, "bbox": [102, 64, 510, 141], "out": "assets/result/fig13-shell-execve.png", "dpi": 240},
+ {"page": 13, "bbox": [316, 224, 558, 325], "out": "assets/result/table7-census-live.png", "dpi": 240},
+ {"page": 6, "bbox": [62, 412, 285, 517], "out": "assets/result/table2-census.png", "dpi": 240}
+]
