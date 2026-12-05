@@ -1,0 +1,102 @@
+{
+ "title": "Skill漏洞扫一堆，真凶是shell",
+ "body": "NTU 和南开团队扫了 ClawHub 全部 48,682 个 Skill，再放进真 Agent 里打。结论很反直觉：扫出来最多的漏洞几乎打不穿，真正的入口在 Agent 自己身上。\n\n🔗 攻击怎么发生\n出行 Skill 让 Agent 从邮件里提取城市名填进 --to。攻击者写 Paris$(…)，Agent 照填后交给 bash -c，shell 在 Skill 运行前就执行了 $(…)。\n\n🧬 生来带病\n能解析依赖的 Skill 里 49.6% 挂着带 CVE 的版本。npm 是先发布、后曝漏洞；Skill 反过来，78.3% 发布那天就钉在漏洞版本上，中位数在 CVE 公开 676 天后，98.6% 早有修复版。源头是 pip freeze：一份 127 行的 freeze 文件被复制进 40 个 Skill。半年后复扫，只修好 1.7%。\n\n🎯 扫出来多，打得穿的少\n沙箱里 14 个依赖 CVE 一个没打通。全库只有 24% 的带病依赖在运行时被 import，真正可达的只占 3%。\n自己写的漏洞却 22 个打通 21 个。读书 Skill 把书的片段发给 LLM，再 exec 它返回的代码，书里藏一句指令，载荷就带着 API Key 和 SSH 凭据跑起来。差旅 Skill 把城市、乘客信息拼进 9 处 os.system。\n\n💥 真 Agent 实测\ngpt-4o-mini 配 bash -c 工具，抽 200 个 Skill，打穿 97 个，其中 95 个是 Agent 自己的 shell 先执行了载荷，56 个 Skill 的代码根本没问题。\n1️⃣ 同一批 Skill，把 shell 换成参数向量工具（直接传参数列表），成功率从 94.8% 掉到 10.3%，剩下 10 个全是确认的代码漏洞\n2️⃣ 381 个确认有风险的 Skill，半年后 83% 还在架，累计下载 52.9 万次\n\n💡 一句话\nSkill 的风险一半是老问题被放大，另一半来自 Agent 怎么运行它，后者扫 Skill 代码扫不出来。\n\n⚠️ 局限\n只看了一个注册中心的一个快照，真 Agent 只测了 GPT 系\n\n📄 arXiv 2611.30932",
+ "tags": [
+  "AI安全",
+  "AIAgent",
+  "网络安全",
+  "供应链安全",
+  "大模型",
+  "论文分享"
+ ],
+ "collection": "AI Agent 安全",
+ "pages": [
+  [
+   {
+    "fig": "assets/header.png"
+   },
+   {
+    "fig": "assets/fig/fig1-exposure.png",
+    "caption": "一行伪装成城市名的载荷，五个暴露点"
+   }
+  ],
+  [
+   {
+    "fig": "assets/result/fig10-born-vuln.png",
+    "clip": [
+     0,
+     0,
+     0.5,
+     1
+    ],
+    "caption": "npm：先发布，后曝出漏洞，再靠 lock 文件升级"
+   },
+   {
+    "fig": "assets/result/fig10-born-vuln.png",
+    "clip": [
+     0.5,
+     0,
+     1,
+     1
+    ],
+    "caption": "Skill：漏洞公开两年后才发布，直接钉在旧版本"
+   },
+   {
+    "fig": "assets/fig/listing2-ossystem.png",
+    "caption": "差旅 Skill 把参数拼进 9 处 os.system"
+   }
+  ],
+  [
+   {
+    "fig": "assets/result/fig12-dep-reach.png",
+    "clip": [
+     0,
+     0,
+     0.5,
+     1
+    ],
+    "caption": "自写漏洞 22 个打通 21 个，依赖 CVE 0 个"
+   },
+   {
+    "fig": "assets/result/fig12-dep-reach.png",
+    "clip": [
+     0.5,
+     0,
+     1,
+     1
+    ],
+    "caption": "带 CVE 的依赖只有 24% 在运行时被 import"
+   },
+   {
+    "fig": "assets/fig/listing1-exec.png",
+    "caption": "读书 Skill 直接 exec LLM 返回的代码"
+   }
+  ],
+  [
+   {
+    "fig": "assets/result/fig13-shell-execve.png",
+    "clip": [
+     0,
+     0,
+     0.5,
+     1
+    ],
+    "caption": "走 bash -c：97 个打穿 92 个"
+   },
+   {
+    "fig": "assets/result/fig13-shell-execve.png",
+    "clip": [
+     0.5,
+     0,
+     1,
+     1
+    ],
+    "caption": "换参数向量工具：只剩 10 个"
+   },
+   {
+    "fig": "assets/result/table7-census-live.png",
+    "caption": "200 个 Skill 在真 Agent 上的去向"
+   }
+  ]
+ ]
+}
