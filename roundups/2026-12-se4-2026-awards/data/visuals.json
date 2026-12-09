@@ -1,0 +1,17 @@
+{
+ "conf": "2026 软工四大顶会",
+ "label": "Distinguished Paper Award",
+ "count": "75 篇",
+ "sub": "ICSE · FSE · ISSTA · ASE",
+ "headers": [
+  "assets/headers/icse-whispercatcher.png",
+  "assets/headers/icse-preserve.png",
+  "assets/headers/fse-carbon-taxed.png",
+  "assets/headers/fse-fuzz-harness-degradation.png",
+  "assets/headers/issta-probo-jvm.png",
+  "assets/headers/issta-semantix.png",
+  "assets/headers/ase-tdrepro.png",
+  "assets/headers/ase-clarity-orchid.png",
+  "assets/headers/ase-minipoly.png"
+ ]
+}
