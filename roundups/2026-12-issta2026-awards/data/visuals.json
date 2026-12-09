@@ -1,0 +1,71 @@
+{
+"conf": "ISSTA 2026",
+"label": "Distinguished Paper Award",
+"count": "19 篇",
+"sub": "4 篇在把前人的结论重测一遍",
+"headers": [
+"assets/headers/android-malware-illusion.png",
+"assets/headers/equivalent-mutants-llm.png",
+"assets/headers/llm-test-carving.png",
+"assets/headers/blade-tpl-binaries.png",
+"assets/headers/tile-program-bugs.png",
+"assets/headers/verilator-bugs.png",
+"assets/headers/poirot-ads-rca.png",
+"assets/headers/lingxi.png",
+"assets/headers/killing-surviving-mutants.png"
+],
+"xhs_title": "ISSTA 2026 Distinguished Paper",
+"xhs_pages": [
+[
+{
+"img": "assets/headers/android-malware-illusion.png",
+"tag": "重测",
+"cap": "号称 95% 召回率，换个子集掉到 56%"
+},
+{
+"img": "assets/headers/equivalent-mutants-llm.png",
+"tag": "重测",
+"cap": "98% 的方法同时在训练集和测试集"
+},
+{
+"img": "assets/headers/llm-test-coverage-mutation.png",
+"tag": "重测",
+"cap": "覆盖率评大模型写的测试，未必靠谱"
+}
+],
+[
+{
+"img": "assets/headers/llm-test-carving.png",
+"tag": "工业",
+"cap": "字节内部用了 9 个月，3196 个测试"
+},
+{
+"img": "assets/headers/business-logic-bugs.png",
+"tag": "工业",
+"cap": "从需求文档出发抓业务逻辑 bug"
+},
+{
+"img": "assets/headers/blade-tpl-binaries.png",
+"tag": "供应链",
+"cap": "二进制第三方库检测，相似度不是证据"
+}
+],
+[
+{
+"img": "assets/headers/tile-program-bugs.png",
+"tag": "GPU",
+"cap": "301 个 GPU 内核编译 bug 首次系统研究"
+},
+{
+"img": "assets/headers/verilator-bugs.png",
+"tag": "硬件",
+"cap": "Verilator 488 个 bug，四分之一是错误编译"
+},
+{
+"img": "assets/headers/multi-av-deadlocks.png",
+"tag": "自动驾驶",
+"cap": "87% 的多车死锁里没人违规"
+}
+]
+]
+}

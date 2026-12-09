@@ -1,0 +1,76 @@
+{
+"conf": "NDSS 2026",
+"label": "Distinguished Paper Award",
+"count": "10 篇",
+"sub": "一半一作来自国内团队",
+"headers": [
+"assets/headers/gpu-em-snooping.png",
+"assets/headers/occupy-probe.png",
+"assets/headers/fuzzilicon.png",
+"assets/headers/dns-bailiwick.png",
+"assets/headers/email-aliases.png",
+"assets/headers/lte-femtocells.png",
+"assets/headers/loki.png",
+"assets/headers/indicator-of-benignity.png",
+"assets/headers/decompiling-synergy.png"
+],
+"xhs_title": "NDSS 2026 Distinguished Paper",
+"xhs_pages": [
+[
+{
+"img": "assets/headers/gpu-em-snooping.png",
+"tag": "硬件",
+"cap": "隔墙 6 米，用 GPU 电磁泄漏偷模型结构"
+},
+{
+"img": "assets/headers/occupy-probe.png",
+"tag": "硬件",
+"cap": "用户态按单条指令窥探内核分支"
+},
+{
+"img": "assets/headers/fuzzilicon.png",
+"tag": "硬件",
+"cap": "逆向 Intel 微码接口，给真 CPU 做模糊测试"
+},
+{
+"img": "assets/headers/dns-bailiwick.png",
+"tag": "网络",
+"cap": "控制一个子域名，毒化父域名"
+}
+],
+[
+{
+"img": "assets/headers/lte-femtocells.png",
+"tag": "网络",
+"cap": "家庭基站成了攻击核心网的跳板"
+},
+{
+"img": "assets/headers/email-aliases.png",
+"tag": "邮件",
+"cap": "一个邮箱在 npm 注册 139 个账号"
+},
+{
+"img": "assets/headers/loki.png",
+"tag": "诈骗",
+"cap": "找搜出来全是诈骗站的关键词"
+}
+],
+[
+{
+"img": "assets/headers/indicator-of-benignity.png",
+"tag": "检测",
+"cap": "安全厂商 6 年误报数据，找良性证据"
+},
+{
+"img": "assets/headers/phishing-wonderland.png",
+"tag": "检测",
+"cap": "以太坊钓鱼检测的漂亮数字从哪来"
+},
+{
+"img": "assets/headers/decompiling-synergy.png",
+"tag": "逆向",
+"cap": "大模型让逆向新手追平专家"
+}
+]
+]
+}

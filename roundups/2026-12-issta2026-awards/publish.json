@@ -1,0 +1,25 @@
+{
+  "images": {
+    "assets/headers/android-malware-illusion.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n2EWu2vOgiaY7IlU2xmTSthHbd7cooRWprxwADSY8ubJGd4OmL2Wd9qLKp1yRWOCuXdJUe9gd0UKtBbqtP41ltCetb4J4GGk6gg/0?from=appmsg",
+    "assets/headers/equivalent-mutants-llm.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n2RJPGPiaI0UojfuTPbW7WCXgYBgmDjAmqF25wpxceH0ibxicUibZaGkNQnMpbNWATSLba4oNicv5CFZYRf411H3aDNHbImeC4IYuU0/0?from=appmsg",
+    "assets/headers/llm-test-coverage-mutation.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n2ic22ia4uMHWLZbYyMxLobtVJlMMIZsI5bkzWSiaS2zFcAR7NNUC2mQiapCDuJKaD9Re8MNdZnnD6RO2sWKibxIjLbj01BCANVyM74/0?from=appmsg",
+    "assets/headers/killing-surviving-mutants.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n0HskDte8V2TJImYGQvGl72VvXZUU14iba7aagaZDptm70Obg5krQkrRlviafqiaeo5I7icU4DiccsL8K8ib6cBbdBqNevu3FkZVpz7c/0?from=appmsg",
+    "assets/headers/llm-test-carving.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n1mRwJrU8g53oGWvhiaY1RARfiacRvmGOCRhGFVN80ouXcfm8MQ6sSOkAjFiaNlFcUIIsGkK99NuA8y7ricAgelC6cKjn5LKOqNGOs/0?from=appmsg",
+    "assets/headers/business-logic-bugs.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n2cN4MfmTcXxK0V1mbkJmxICvwBFDYq1iblUkRqxytvdQo4PWngAu57g9q2BbupxibHEXdGE83aBdB7Jac80wHP0O0jvjb3PI78k/0?from=appmsg",
+    "assets/headers/obsolete-android-gui-tests.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n2WYEfEYNU3hgn3QWXPiaJfJWBlib7CXibmpsduPcJUAicfoVrPEPI6fXfsdnr1ywMTS3hKpQibYWPT9ibJXIAeicLT8QjvVU1RCicmmAw/0?from=appmsg",
+    "assets/headers/probo-jvm.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n0s9pP0aKicQ7M9r7xNialbxaBk1ic7FA8nLMddlrFj8HtgiarDGFXDpjheluuhrhsHuT4TcyajyQVZMxA6NymAFx2NOX9Yo1icJTibc/0?from=appmsg",
+    "assets/headers/blade-tpl-binaries.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n19LzFsNiaQ5Biba6IJ8F8UlT3UD4LBlHRickzZ5OqwxLhwQAVBVicvwYLmwJa8DPzJzACjS7sQqVO2DV7ChxKHDMjia6avtCoe2rZs/0?from=appmsg",
+    "assets/headers/tile-program-bugs.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n3v9S2FjJHgVwU31GZJnWggkbyGovysTiaT7FPrg0jYI5ckLibiciaZrD5Qf4G3h6XOqdJYdAIWX3icXZlSQP1R77gXxTicncym1kgNY/0?from=appmsg",
+    "assets/headers/verilator-bugs.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n0ncseY3r8hpJmmebNicRfgQ1xYIqicZpfUibAHuQLzf487JZiaLTrN9VQLOaLhBf2jRCTQVcNPqdweeJ00cWQSGt3xDSHec6PKOZg/0?from=appmsg",
+    "assets/headers/mpi-predictive-monitoring.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n3D1v5mpUejMMic6Kia9WsAKvz5EorzicV6ibmgEH3HqWO5nXqozIwZwbDODNrJwBq71zPGTRf13CHwemRDYFP6CMKNQVHbqYBUwJs/0?from=appmsg",
+    "assets/headers/semantix.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n1piaGMoymolRzHTxniaCTlk6xPPLot1mGZP34L5JrYUTAmBC7OmIgdrtUum022pfNphToPibyxVQBe8VDmBxib0mJ6YtypcjYiaF2g/0?from=appmsg",
+    "assets/headers/poirot-ads-rca.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n1yfAwCjG2ltvRIZT7aO1yThEyB2LFEts6o9pacZldsbyaRlhdmBZ4AA8zibmObQHXsMjhkggUaGKP6kNNImiaicp0icWWibLBoxYRg/0?from=appmsg",
+    "assets/headers/multi-av-deadlocks.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n0fDXQvxYCOH1DyWayLL7lcAKicMqJ1X539c4Q2IGEzkQR7Agu07VoDVwbY9cpMibkIMImyRo4ycTTR9ltKsWGUxeAV5OY4s0akQ/0?from=appmsg",
+    "assets/headers/lingxi.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n3P0L90Zueib62L2KfubQeEWkf8yOYJnEzn3rfaPGVia7dfNsEMhnpwzhlh0GhibT1rnIFewdnS5MfcjCyk2UoQ3WEDGHYpQtWTSo/0?from=appmsg",
+    "assets/headers/code-mue.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n2UXNv2iaibnURR70BDvZFuOxiarqDZqficDbvYKEGqlq8Zia7ibGyVVGaSfQ6wWCfNiayTxwx9xOsTww8xH61ZgogCIwpV7uBxnkqBvQ/0?from=appmsg",
+    "assets/headers/xai-trust-code-review.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n1qRVQBdB9ahnGkr0tyZUQxFBK1HQ02vqxwhSvE0vmHLnY2zIuHkhZuGQydEfSOjOtyQMQJhM9PXYd9esGqOvz9M9SkoCtBBKw/0?from=appmsg",
+    "assets/headers/card-rpcspecter-detecting-blockchain-rpc-bugs.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n3YRn7Hk4jTcxBCl5KBlUccia9c2htm4wSFLSkdbccDlL2udlF7EjAoJpyFugvhEvA7rlN4NKlPooHY3MpK4THPn8hCcnsoTSrY/0?from=appmsg"
+  },
+  "draft_media_id": "5sQcxeXfVDnkQKZe-gxCbeN6epDJ5V3_L9G-lQhBF6d2sQXJ25qAlmRd2X2dSXHG",
+  "thumb_media_id": "5sQcxeXfVDnkQKZe-gxCbZyOSB-rOdFg4Wv7wXZaGpsnDF1LGbGRocHbxrAYSg_k"
+}

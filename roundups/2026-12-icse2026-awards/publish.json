@@ -1,0 +1,28 @@
+{
+  "images": {
+    "assets/headers/whispercatcher.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n0CdjDPZw9TdaOfkDNPtpox7icz84P6KMokaNbLUMHN5ClhIzia1NPiczXpRsg1DsmYxbDjHAKblSG6jHTovBiaMVCCe6PKaKDNl8U/0?from=appmsg",
+    "assets/headers/icv-vulns.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n07YYkE4TUAn0qawNhYplQLEtNibjLpEmp6RWdF8UheKWyPiagZSS9wforFuCKoPoVicXxjoZyJTfFbqRAibyhyYNFkEKs8ZYf83LM/0?from=appmsg",
+    "assets/headers/well-begun-avr.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n0zBXDKKH8eKrr5FXZGfgnco7icJj5EXNvECDe4x8IvmtdzsfC6dDLBibvuVTcHbR6y5dcPPyYEaCMtNtYtrdnzqKBw8W9EybLPw/0?from=appmsg",
+    "assets/headers/hidden-cost-readability.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n1LS7yyNLz1LaKy0ZJHtd3CLmGNXfFv9GCTOrcJbeNZuFsyAjl3BRQiblibbl9PweQFSic5IqKArmRsIrFHiaKkk2bQEzvVI4jzBoo/0?from=appmsg",
+    "assets/headers/preserve.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n3Uzlr2Ptg5ql2S8PqJVBZXGhA2pFhtlmrAvXbPKib0zlLCXSic18clUJJbkdM7CKaTFMj3HLRl2FbKTUD4KFK8Xl4ybKlV36PP0/0?from=appmsg",
+    "assets/headers/proxywar.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n3B9ZV6QBoPlPQnksU4uFK07RIXloRYhB3rByCzSydh94tBIzicQdr4qnScg0pSjicJYJOtzGXoyz1mmS6qSic64sqXt0pqNN2GzE/0?from=appmsg",
+    "assets/headers/commit-msg-eval.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n1PtvcHfBkxGrvFXfjHtvw5DIseVeQKzWBmselZWYHt0jC3mM7zOxMtT5iaXDknk3fmwECkHFdiaVR7bG7Up9icl0FL6WHqNCmicII/0?from=appmsg",
+    "assets/headers/think-like-human.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n2ric0ZkPOJ5z6kNPI1icmmibI6KMCsk5z7ROFXg6M8lOicwVfVOgHAOekZKPDxahhLIGXOIPFOPONkASoGqTuictyaeSLBep0TnRM4/0?from=appmsg",
+    "assets/headers/sealign.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n3USMwrOQkeaWQlDnYjAOunSL9XstRch3oeibOvxMpRyIwHPW2hpQELWuWUxkwJ0kmXbTUicmzxickZOv8ptzejhlpsGFyrbDHTCE/0?from=appmsg",
+    "assets/headers/ethically-sourced.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n2eq0k5u0Uy08CqYa9rGHb2fHVRs89p18zNAF3FgGUbd5js5kOTQn6Qaj8EpiaWjveosClu5aOqIN3h6LkJGeXSf3yHSTjnvpjk/0?from=appmsg",
+    "assets/headers/hoareprompt.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n0ORsA6hkVLytaITBONOCI4lfoVkzGJrkbjlEcMb6FGO4toUEtiacl66HRic9cuyhqr9lbWAwHC0kuI3AMb5S2YnPXIRY3JKnU1c/0?from=appmsg",
+    "assets/headers/jit-type-annotation.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n0OmYAlBU5zgCdnVkTic5n4rUnpIicgnk9iaRExsq1NMn83TficTYPPiaiabKKFZ5hxkV11JvOFUkZ5Y8q0qzuib9jl2cVxTR3cqcARaw/0?from=appmsg",
+    "assets/headers/unicor.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n1vyXQnLF64MVXROFcInVHWILOA1NoUCkLFI8tYicFNL6B5rgmY56s3ib3Sx8ic8ENsgIcSxdH1uwuI0tWSOyThfkUKeSJvmGXnn0/0?from=appmsg",
+    "assets/headers/dl-model-fixing.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n0Pjz4lxpyMLTddetzClwH16YbmUlib0T6tyQG2f7oUwWlQdZLRnGylicxQkv5q0ZUib0RHUvJl9URwan2nRiaQzoicZibekWwwKKKibQ/0?from=appmsg",
+    "assets/headers/sat-linux.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n0DhnMMx8Xicia2jibdJpGuOfZ88PuMibX1YovyQucoKkdoibM7ic2HHtp3JxKzcuwwTfr1EVVZFVuSFgl8C7PE4senxahpwktJRSM2s/0?from=appmsg",
+    "assets/headers/genai-tool-use.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n0J5x6a18V13zHeuo0uDic07ibb1U2WFnvbMv02RBctXKaiaXmrOhaZb2ia7GH0LRwN8Eib1XFGf3g0BdibTJ3UEIclDpUsyyrUTicEib4/0?from=appmsg",
+    "assets/headers/card-an-empirical-study-on-static-application.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n21y6AbbugA9AA3lmNx3KGxdpibL6NXqsBKtD60PSNDib7fprqTP1dbwko2KK7eGKtel0ibHIABYriayN6b3RBLYon7YI5r2RQMOGY/0?from=appmsg",
+    "assets/headers/card-synthetic-repo-level-bug-dataset-for-tra.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n3BFaLylyJjlicvJnaTXHZrcTwWiaiamYcgsQv1VzyTH88gkYzNgVJhyCCLt2RklB1W0N6fwsMpm6CrE3MInibvZmb4xjiayIdT1W4I/0?from=appmsg",
+    "assets/headers/card-accurate-inference-of-termination-condit.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n03U6KE1cQR3scphB1tkc23b88oy1mJ8thHT4gVQ3dJpDiaZr4ibXjLEvj5cfSsz0wXLxeFGd3qEyGXhicN1x7cJQV2kNNkTTcEicQ/0?from=appmsg",
+    "assets/headers/card-accelerating-ic3-verification-by-exploit.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n3PSMxA8oAFKF9LcXR6P8dTOE8CIuvGmfuItqDOxmKKib24VgjHNiaglndAAmJ4CUrFicUfwg90NmxhfpaLFSODtH2ZnGXVBibwkYc/0?from=appmsg",
+    "assets/headers/card-remediating-superfluous-re-rendering-in.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n3qv9iclBBNiaibCYnOiaSEibkYSVY78GzvX6lLhGqsBAYrgicqiaQfEb6T0FHjuxCNFaMYfic0GqbwgkQXMlmRwEXaIicAicuwyn5fI2npU/0?from=appmsg",
+    "assets/headers/card-making-our-life-less-monotonous-or-just.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n3x7avcOxicFagiahO3B5DswXXTFh26SodWMgBWDqkuX2jq0OD5Hqq4ZeTLKBX0XpMqnkHaImBH3p2ncchkKwG0FrMTeJibBcg35w/0?from=appmsg"
+  },
+  "draft_media_id": "5sQcxeXfVDnkQKZe-gxCbR-kbog8RuXGcDYFD47FryxmWGIipD9D24_Pv5-PpCc9",
+  "thumb_media_id": "5sQcxeXfVDnkQKZe-gxCbTbaWzdSeF3J91C7hYnts8wBYGnh-K_W8Tc0y1waE2oZ"
+}

@@ -1,0 +1,18 @@
+{
+  "title": "USENIX Sec 2026 Distinguished Paper",
+  "body": "USENIX Security 2026 两轮投稿共评出 9 篇 Distinguished Paper，逐篇读完，按方向整理👇\n\n🔌 协议与基础设施\n· Opossum：同一服务同时支持两种 TLS 升级方式时，纯中间人就能让请求和响应错位，不靠任何实现 bug；全网超 300 万台服务器两种都开\n· CPDLC：管制员和飞行员之间的数据链没有加密，软件无线电自制地面站能发假指令，一个断开帧让整片飞机掉线，欧洲 85% 的商业航班在用\n\n💻 系统与硬件\n· Download More RAM：纯软件内存别名攻击，打穿 Windows 虚拟化安全和 HVCI，杀软、EDR、反作弊全失守，微软给了 CVE\n· Integer Overflow Endgame：编译器改表达方式 + 极小指令集扩展，整数溢出检查开销从 14.9% 压到约 0.3%，够默认开启\n\n🌐 Web、移动与隐私\n· Bridges to Self：Meta Pixel 借手机 localhost 把网页 Cookie 和 Facebook/Instagram 登录账号连上，七成多网站在用户点同意前就发起连接（同获 Internet Defense Prize）\n· The State of Passkeys：测了 103 个 passkey 网站，18 个能被接管账号，53 个至少有一个高危问题，协议没错，错在接入\n· LPG：手机直连低轨卫星时把身份和位置解耦，在真实在轨卫星上跑通（新国立、北大、北邮）\n\n👥 人的因素\n· 卢旺达移动支付：30 位商家里 17 位靠看顾客手机确认收款，一张旧截图就能骗过\n· 乌干达反输油管道抗议者：被捕被视为必然，防监控渗进住处、出行和身份信息\n\n💡 几点判断\n· AI 是今年最热的投稿方向，9 篇获奖里一篇都没有\n· 5 篇在拆默认可信的地基：TLS、浏览器隔离、Windows VBS、航空数据链、passkey，标准没错，错在部署组合\n· 两篇非洲田野调查，延续 USENIX 每年奖励弱势人群研究的传统\n· 一作单位欧洲 5 篇、美国只有 1 篇",
+  "tags": [
+    "USENIXSecurity",
+    "网络安全",
+    "信息安全",
+    "顶会论文",
+    "论文分享",
+    "科研日常"
+  ],
+  "images": [
+    "xhs/images/01.png",
+    "xhs/images/02.png",
+    "xhs/images/03.png"
+  ],
+  "source": "usenix.org 程序页获奖标记；论文正式版"
+}

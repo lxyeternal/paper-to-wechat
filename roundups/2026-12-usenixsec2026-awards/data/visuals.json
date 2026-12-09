@@ -1,0 +1,14 @@
+{"conf":"USENIX Security 2026","label":"Distinguished Paper Award","count":"9 篇","sub":"没有一篇在研究 AI",
+"headers":["assets/headers/opossum.png","assets/headers/bridges-to-self.png","assets/headers/download-more-ram.png","assets/headers/passkeys.png","assets/headers/cpdlc.png","assets/headers/intoverflow-endgame.png","assets/headers/lpg.png","assets/headers/rwanda-momo.png","assets/headers/uganda-eacop.png"],
+"xhs_title":"USENIX Sec 2026 Distinguished Paper",
+"xhs_pages":[
+[{"img":"assets/headers/opossum.png","tag":"协议","cap":"同时开两种 TLS，中间人就能让连接错位"},
+{"img":"assets/headers/cpdlc.png","tag":"航空","cap":"管制员和飞行员的数据链没加密，可发假指令"},
+{"img":"assets/headers/download-more-ram.png","tag":"系统","cap":"纯软件打穿 Windows 虚拟化安全"}],
+[{"img":"assets/headers/intoverflow-endgame.png","tag":"系统","cap":"整数溢出检查开销压到 0.3%，可默认开启"},
+{"img":"assets/headers/bridges-to-self.png","tag":"隐私","cap":"Meta 借 localhost 把网页和 App 身份连上"},
+{"img":"assets/headers/passkeys.png","tag":"Web","cap":"103 个 passkey 网站，18 个能被接管账号"}],
+[{"img":"assets/headers/lpg.png","tag":"隐私","cap":"手机直连卫星，身份和位置解耦"},
+{"img":"assets/headers/rwanda-momo.png","tag":"人","cap":"卢旺达商家看顾客手机确认收款"},
+{"img":"assets/headers/uganda-eacop.png","tag":"人","cap":"乌干达抗议者如何躲避国家监控"}]
+]}

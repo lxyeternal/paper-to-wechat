@@ -1,0 +1,18 @@
+{
+  "title": "NDSS 2026 Distinguished Paper全名单",
+  "body": "NDSS 2026 共评出 10 篇 Distinguished Paper，逐篇读完，按方向整理👇\n\n🔧 硬件与侧信道\n· ModelSpy：GPU 推理时的电磁辐射暴露模型结构，隔墙 6 米还原层划分准确率 97.6%（浙大）\n· OCCUPY+PROBE：用户态的 BTB 条目会被内核条目挤掉，按单条指令窥探内核分支，泄露内核 RSA 私钥、绕过 KASLR（清华）\n· Fuzzilicon：逆向 Intel 微码更新接口，给真实 x86 芯片做覆盖率引导的模糊测试，挖出两个新的推测执行漏洞\n\n🌐 网络基础设施\n· Cuckoo Domain：DNS 解析器\"宁可多存\"，控制一个子域名就能毒化父域名，44.64% 开放解析器受影响，3 个 CVE（清华）\n· 家庭基站：4 款商用 4G 家庭基站找出 5 个严重漏洞，攻陷一台就能打核心网，推动 3GPP 立项（清华）\n\n✉️ 邮件与诈骗\n· 邮件别名：网站分不清 a+b@gmail 和 a@gmail，有人用一个邮箱在 npm 注册 139 个账号（复旦、清华）\n· LOKI：不找诈骗站，找\"搜出来全是诈骗站\"的搜索词，从 1663 个种子挖出 5 万多个新诈骗站\n\n🔍 检测与分析实践\n· Indicator of Benignity：安全厂商 6 年误报数据，误报才是生产里的真问题，用大模型找证明域名清白的证据\n· Phishing in Wonderland：以太坊钓鱼检测论文的漂亮数字，很多是改数据分布造出来的\n· Decompiling the Synergy：48 人 109 小时实验，大模型让逆向新手的理解率提高约 98%，追平专家，专家几乎没变化\n\n💡 几点判断\n· 一半一作来自国内团队，清华参与 4 篇\n· 同一个清华团队今年 NDSS、CCS 各拿一篇 DNS 缓存投毒的 Distinguished Paper\n· AI 进了 4 篇，但都是被偷的模型、辅助工具或被审视的方法，没有一篇做越狱\n· 硬件 3 篇，全部在真实商用芯片上完成",
+  "tags": [
+    "NDSS",
+    "网络安全",
+    "信息安全",
+    "顶会论文",
+    "论文分享",
+    "科研日常"
+  ],
+  "images": [
+    "xhs/images/01.png",
+    "xhs/images/02.png",
+    "xhs/images/03.png"
+  ],
+  "source": "ndss-symposium.org 2026 Awards；论文正式版"
+}

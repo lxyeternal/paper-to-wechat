@@ -1,0 +1,88 @@
+{
+"conf": "ASE 2026",
+"label": "Distinguished Paper Award",
+"count": "24 篇",
+"sub": "Agent 既是工具，也是被保护的对象",
+"headers": [
+"assets/headers/refineact.png",
+"assets/headers/smartpoc.png",
+"assets/headers/ctxfuzz.png",
+"assets/headers/agents-szz.png",
+"assets/headers/agentexecutor.png",
+"assets/headers/a11yrepair.png",
+"assets/headers/same-scrutiny.png",
+"assets/headers/fragmented-markers.png",
+"assets/headers/minipoly.png"
+],
+"xhs_title": "ASE 2026 Distinguished Paper",
+"xhs_pages": [
+[
+{
+"img": "assets/headers/refineact.png",
+"tag": "Agent安全",
+"cap": "运行时校验 Agent 每个动作，失败率 77%→39%"
+},
+{
+"img": "assets/headers/smartpoc.png",
+"tag": "漏洞",
+"cap": "合约审计报告自动变成可执行 PoC"
+},
+{
+"img": "assets/headers/ctxfuzz.png",
+"tag": "漏洞",
+"cap": "Agent 与模糊器协作，AIxCC 62 个目标打中 61 个"
+}
+],
+[
+{
+"img": "assets/headers/agents-szz.png",
+"tag": "Agent",
+"cap": "一步跨过 SZZ 二十年的进步"
+},
+{
+"img": "assets/headers/agentexecutor.png",
+"tag": "Agent",
+"cap": "让缺依赖的代码片段也能跑起来"
+},
+{
+"img": "assets/headers/a11yrepair.png",
+"tag": "修复",
+"cap": "无障碍补丁被谷歌、微软等项目合并"
+}
+],
+[
+{
+"img": "assets/headers/same-scrutiny.png",
+"tag": "AI代码",
+"cap": "标上 AI 生成，评审看得更久但没更仔细"
+},
+{
+"img": "assets/headers/fragmented-markers.png",
+"tag": "AI代码",
+"cap": "AI 编程效率研究用了 187 种指标"
+},
+{
+"img": "assets/headers/comprehension-proxies.png",
+"tag": "人",
+"cap": "代码可理解性的测量指标靠不靠谱"
+}
+],
+[
+{
+"img": "assets/headers/kqfuzz.png",
+"tag": "模糊测试",
+"cap": "量子计算库模糊测试，13 个 bug 全确认"
+},
+{
+"img": "assets/headers/tdrepro.png",
+"tag": "测试",
+"cap": "复现时序相关的不稳定测试"
+},
+{
+"img": "assets/headers/nbtest.png",
+"tag": "测试",
+"cap": "给机器学习 Notebook 自动生成断言"
+}
+]
+]
+}

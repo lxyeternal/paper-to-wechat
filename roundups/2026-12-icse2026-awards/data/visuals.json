@@ -1,0 +1,71 @@
+{
+"conf": "ICSE 2026",
+"label": "Distinguished Paper Award",
+"count": "22 篇",
+"sub": "12 篇一作来自中国内地",
+"headers": [
+"assets/headers/whispercatcher.png",
+"assets/headers/icv-vulns.png",
+"assets/headers/hidden-cost-readability.png",
+"assets/headers/proxywar.png",
+"assets/headers/preserve.png",
+"assets/headers/sat-linux.png",
+"assets/headers/hoareprompt.png",
+"assets/headers/sealign.png",
+"assets/headers/genai-tool-use.png"
+],
+"xhs_title": "ICSE 2026 Distinguished Paper",
+"xhs_pages": [
+[
+{
+"img": "assets/headers/whispercatcher.png",
+"tag": "安全",
+"cap": "4966 个应用在你点同意前就发隐私数据"
+},
+{
+"img": "assets/headers/well-begun-avr.png",
+"tag": "安全",
+"cap": "先找该改哪，再迭代修漏洞"
+},
+{
+"img": "assets/headers/hidden-cost-readability.png",
+"tag": "大模型",
+"cap": "代码格式化白占 24.5% 输入 token"
+}
+],
+[
+{
+"img": "assets/headers/proxywar.png",
+"tag": "大模型",
+"cap": "pass@k 相近，打比赛胜率差三倍"
+},
+{
+"img": "assets/headers/preserve.png",
+"tag": "大模型",
+"cap": "大模型服务尾延迟降 41%"
+},
+{
+"img": "assets/headers/sealign.png",
+"tag": "Agent",
+"cap": "基础模型做 SWE-Bench 只解 3.7%"
+}
+],
+[
+{
+"img": "assets/headers/sat-linux.png",
+"tag": "形式化",
+"cap": "SAT 求解器追不上 Linux，每七年慢一倍"
+},
+{
+"img": "assets/headers/hoareprompt.png",
+"tag": "验证",
+"cap": "让大模型用自然语言做霍尔逻辑推理"
+},
+{
+"img": "assets/headers/genai-tool-use.png",
+"tag": "开发者",
+"cap": "同一团队，有人天天用 AI，有人不用"
+}
+]
+]
+}

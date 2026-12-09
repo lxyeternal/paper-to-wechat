@@ -1,0 +1,15 @@
+{"conf":"FSE 2026","label":"Distinguished Paper Award","count":"10 篇","sub":"7 篇围绕大模型",
+"headers":["assets/headers/grounded-debugging.png","assets/headers/vibe-coding.png","assets/headers/debugging-agents-dynamic.png","assets/headers/graphlocator.png","assets/headers/pig.png","assets/headers/clotho.png","assets/headers/carbon-taxed.png","assets/headers/fuzz-harness-degradation.png","assets/headers/bcsd-vuln.png"],
+"xhs_title":"FSE 2026 Distinguished Paper",
+"xhs_pages":[
+[{"img":"assets/headers/grounded-debugging.png","tag":"人","cap":"职业开发者到底怎么调试"},
+{"img":"assets/headers/vibe-coding.png","tag":"人","cap":"vibe coding 像掷骰子，两成时间在等模型"},
+{"img":"assets/headers/debugging-agents-dynamic.png","tag":"Agent","cap":"给调试 Agent 换函数级调试器，1.28 美元修一个"}],
+[{"img":"assets/headers/graphlocator.png","tag":"Agent","cap":"用因果图从症状找到病根代码"},
+{"img":"assets/headers/pig.png","tag":"大模型","cap":"大模型做 Python 换库迁移，成功率高 53.5%"},
+{"img":"assets/headers/clotho.png","tag":"大模型","cap":"生成之前就预测大模型会不会答错"}],
+[{"img":"assets/headers/carbon-taxed.png","tag":"省钱","cap":"代码模型压缩，内存降 49 倍、碳排降 81%"},
+{"img":"assets/headers/model-fusion.png","tag":"省钱","cap":"多个微调模型合成一个，弱特征别被淹没"}],
+[{"img":"assets/headers/fuzz-harness-degradation.png","tag":"安全","cap":"OSS-Fuzz 测试桩没人维护会怎样"},
+{"img":"assets/headers/bcsd-vuln.png","tag":"安全","cap":"6 万个固件里找第三方库漏洞"}]
+]}

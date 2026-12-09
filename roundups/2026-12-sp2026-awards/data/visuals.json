@@ -1,0 +1,100 @@
+{
+"conf": "IEEE S&P 2026",
+"label": "Distinguished Paper Award",
+"count": "14 篇",
+"xhs_title": "IEEE S&P 2026 Distinguished Paper",
+"xhs_pages": [
+[
+{
+"img": "assets/headers/phoenix.png",
+"tag": "硬件",
+"cap": "DDR5 Rowhammer，109 秒拿 root"
+},
+{
+"img": "assets/headers/gpubreach.png",
+"tag": "硬件",
+"cap": "GPU Rowhammer 改页表，提权到整机"
+},
+{
+"img": "assets/headers/gpu-aslr.png",
+"tag": "硬件",
+"cap": "NVIDIA GPU 的堆没随机化"
+}
+],
+[
+{
+"img": "assets/headers/breakfast.png",
+"tag": "硬件",
+"cap": "骗 AMD 安全协处理器，伪造机密计算证明"
+},
+{
+"img": "assets/headers/enter-exit-leak.png",
+"tag": "硬件",
+"cap": "微软压测 CPU 隔离，推迟一年发表"
+},
+{
+"img": "assets/headers/trevex.png",
+"tag": "硬件",
+"cap": "黑盒挖瞬态执行漏洞，网页也能泄露"
+}
+],
+[
+{
+"img": "assets/headers/goldilocks.png",
+"tag": "防御",
+"cap": "Hertzbleed 泄漏从线性压到对数"
+},
+{
+"img": "assets/headers/compiler-backdoor.png",
+"tag": "AI",
+"cap": "官方编译器把后门编进模型"
+},
+{
+"img": "assets/headers/llms-in-soc.png",
+"tag": "AI",
+"cap": "45 名 SOC 分析师怎么用大模型"
+}
+],
+[
+{
+"img": "assets/headers/apple-dp-audit.png",
+"tag": "隐私",
+"cap": "苹果差分隐私 9 个机制 5 个不达标"
+},
+{
+"img": "assets/headers/lost-in-translation.png",
+"tag": "通信",
+"cap": "一封邮件伪造任意号码的短信"
+},
+{
+"img": "assets/headers/responsible-disclosure.png",
+"tag": "披露",
+"cap": "422 个固件漏洞从未被披露"
+}
+],
+[
+{
+"img": "assets/headers/card-nebula-proving-machine-executions-via-fo.png",
+"tag": "密码",
+"cap": "zkVM 证明 ERC-20 转账快 260 倍"
+},
+{
+"img": "assets/headers/card-weighted-batched-threshold-encryption-wi.png",
+"tag": "密码",
+"cap": "加密交易池防抢跑，通信降 50 倍"
+}
+]
+],
+"sub": "一半在打硬件，GPU 成了新战场",
+"headers": [
+"assets/headers/gpu-aslr.png",
+"assets/headers/gpubreach.png",
+"assets/headers/phoenix.png",
+"assets/headers/trevex.png",
+"assets/headers/compiler-backdoor.png",
+"assets/headers/apple-dp-audit.png",
+"assets/headers/llms-in-soc.png",
+"assets/headers/goldilocks.png",
+"assets/headers/breakfast.png"
+]
+}
