@@ -1,0 +1,17 @@
+{
+ "conf": "2026 安全四大顶会",
+ "label": "Distinguished Paper Award",
+ "count": "56 篇",
+ "sub": "NDSS · IEEE S&P · USENIX Security · CCS",
+ "headers": [
+  "assets/headers/sp-phoenix.png",
+  "assets/headers/ndss-gpu-em-snooping.png",
+  "assets/headers/usenix-opossum.png",
+  "assets/headers/ccs-gputhor.png",
+  "assets/headers/sp-gpubreach.png",
+  "assets/headers/usenix-bridges-to-self.png",
+  "assets/headers/ccs-metamancer.png",
+  "assets/headers/ndss-dns-bailiwick.png",
+  "assets/headers/sp-compiler-backdoor.png"
+ ]
+}
