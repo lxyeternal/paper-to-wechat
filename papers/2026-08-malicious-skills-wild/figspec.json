@@ -36,9 +36,9 @@
     "page": 7,
     "bbox": [
       318,
-      90,
+      72,
       555,
-      195
+      190
     ],
     "out": "assets/result/fig4-density.png",
     "dpi": 220
@@ -64,5 +64,16 @@
     ],
     "out": "assets/result/table8-sophistication.png",
     "dpi": 220
+  },
+  {
+    "page": 11,
+    "bbox": [
+      50,
+      590,
+      296,
+      668
+    ],
+    "out": "assets/fig/listing-bcc.png",
+    "dpi": 240
   }
 ]

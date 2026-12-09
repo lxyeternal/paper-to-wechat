@@ -150,13 +150,20 @@ def timeline_block(items: list[tuple[str, str, str]]) -> str:
 
 def stats_strip(items: list[tuple[str, str]]) -> str:
     """一排数据块（Markdown `@stats` 块，每行 `- 数值 | 说明`），放在小节开头当"一眼结论"。"""
+    # 手机屏宽约 360px：4 个块挤一排时每块只剩 80px，数值折行、说明被两端对齐拉散（2026-12 用户指出）。
+    # 所以 4 个及以上排成两列网格；数值不折行，说明左对齐。
     tiles = ""
+    two_col = len(items) >= 4
+    width = "width:calc(50% - 8px);" if two_col else "flex:1;"
     for value, label in items:
-        tiles += ('<section style="flex:1;background:#f7f9fb;border-radius:6px;padding:12px 10px;margin:0 4px;">'
-                  f'<p style="margin:0;font-size:19px;font-weight:800;color:{ACCENT};line-height:1.2;'
-                  f'letter-spacing:-.2px;">{value}</p>'
-                  f'<p style="margin:5px 0 0;font-size:12px;color:#6b7785;line-height:1.5;">{label}</p></section>')
-    return f'<section style="display:flex;margin:4px 0 20px;">{tiles}</section>'
+        tiles += (f'<section style="{width}box-sizing:border-box;background:#f7f9fb;border-radius:6px;'
+                  'padding:12px 12px;margin:4px;">'
+                  f'<p style="margin:0;font-size:20px;font-weight:800;color:{ACCENT};line-height:1.25;'
+                  f'letter-spacing:-.2px;white-space:nowrap;text-align:left;">{value}</p>'
+                  f'<p style="margin:5px 0 0;font-size:12.5px;color:#6b7785;line-height:1.55;text-align:left;'
+                  f'letter-spacing:0;">{label}</p></section>')
+    wrap = "flex-wrap:wrap;" if two_col else ""
+    return f'<section style="display:flex;{wrap}margin:4px -4px 20px;">{tiles}</section>'
 
 
 def table_block(rows: list[list[str]]) -> str:
