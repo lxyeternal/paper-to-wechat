@@ -38,6 +38,8 @@
 
 ## 📚 已推送的论文
 
+> 📖 **想看更全的 Agent 安全论文清单？** 我们在另一个仓库 [**Awesome-Agent-Security-Research**](https://github.com/lxyeternal/Awesome-Agent-Security-Research) 按主题持续整理 AI Agent 安全方向的论文（基准、Skill 与插件生态、提示注入、MCP 等），每天更新。条目后带 `Analysis` 链接的，就是本仓库里写过中文解读的那一篇。
+
 公众号文章按合集归档，下面的清单也按合集分组、从新到旧排列。点论文题目看原文，点「原稿」看中文解读。
 
 | 合集 | 关注什么 |
