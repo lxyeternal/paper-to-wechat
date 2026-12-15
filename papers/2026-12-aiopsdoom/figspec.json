@@ -1,0 +1,11 @@
+[
+ {"page": 1, "bbox": [86, 86, 530, 232], "out": "assets/header.png", "dpi": 240},
+ {"page": 5, "bbox": [54, 68, 560, 187], "out": "assets/fig/fig2-attack-stages.png"},
+ {"page": 8, "bbox": [54, 68, 296, 117], "out": "assets/fig/fig5-payload.png"},
+ {"page": 9, "bbox": [318, 68, 562, 202], "out": "assets/fig/fig7-tainted-log.png"},
+ {"page": 14, "bbox": [54, 70, 300, 168], "out": "assets/fig/fig10-shield.png"},
+ {"page": 11, "bbox": [316, 68, 562, 189], "out": "assets/result/fig8-asr.png"},
+ {"page": 19, "bbox": [80, 72, 272, 230], "out": "assets/result/figA1-baseline.png"},
+ {"page": 19, "bbox": [318, 70, 560, 232], "out": "assets/result/figA2-detected.png"},
+ {"page": 21, "bbox": [316, 68, 556, 174], "out": "assets/result/figD1-evasion.png"}
+]

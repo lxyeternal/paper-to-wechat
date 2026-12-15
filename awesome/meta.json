@@ -540,5 +540,16 @@
    "Sen Chen",
    "Yang Liu"
   ]
+ },
+ "2026-12-aiopsdoom": {
+  "topic": "apps",
+  "authors": [
+   "Dario Pasquini",
+   "Evgenios M. Kornaropoulos",
+   "Giuseppe Ateniese",
+   "Omer Akgul",
+   "Athanasios Theocharis",
+   "Petros Efstathopoulos"
+  ]
  }
 }
