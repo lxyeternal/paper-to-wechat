@@ -1,0 +1,93 @@
+[
+ {
+  "page": 2,
+  "bbox": [
+   78,
+   104,
+   534,
+   224
+  ],
+  "out": "assets/header.png",
+  "dpi": 240
+ },
+ {
+  "page": 4,
+  "bbox": [
+   54,
+   68,
+   296,
+   180
+  ],
+  "out": "assets/fig/fig1-lifecycle.png"
+ },
+ {
+  "page": 4,
+  "bbox": [
+   318,
+   272,
+   560,
+   596
+  ],
+  "out": "assets/fig/fig2-motivating.png"
+ },
+ {
+  "page": 6,
+  "bbox": [
+   54,
+   70,
+   560,
+   218
+  ],
+  "out": "assets/fig/fig3-arch.png"
+ },
+ {
+  "page": 11,
+  "bbox": [
+   54,
+   480,
+   296,
+   686
+  ],
+  "out": "assets/result/table2-dataset.png"
+ },
+ {
+  "page": 12,
+  "bbox": [
+   318,
+   90,
+   560,
+   138
+  ],
+  "out": "assets/result/table3-compare.png"
+ },
+ {
+  "page": 13,
+  "bbox": [
+   54,
+   90,
+   296,
+   156
+  ],
+  "out": "assets/result/table4-ablation.png"
+ },
+ {
+  "page": 21,
+  "bbox": [
+   60,
+   338,
+   292,
+   472
+  ],
+  "out": "assets/fig/fig4-case-urls.png"
+ },
+ {
+  "page": 21,
+  "bbox": [
+   60,
+   526,
+   292,
+   680
+  ],
+  "out": "assets/fig/fig5-case-history.png"
+ }
+]
