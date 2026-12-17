@@ -1,0 +1,15 @@
+{
+  "images": {
+    "assets/header.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n3vtsOBd8dzjC0TApho8L1UbSoMFsfxiafxSZ9Rvg0vHKzIBbPfvnXqBVA4IDrgaB7zKz0r5aslWor3Yc17rFJpneAWYwQo8xrk/0?from=appmsg",
+    "assets/fig/fig2-attack-stages.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n2qfSV8ha22B5PymPrAJBMtpPaBwV25nVjz1EHxss709PotARLVIrHMVGicMEQibmicIM036v1icPuzKVZ4mib1IFbqicA9vFNX02o9Q/0?from=appmsg",
+    "assets/fig/fig7-tainted-log.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n01vED1TtrRrtTdDZBmIua1CcibAEsbf7icQCqAYZ5nB6jaNPPvKxKUzyoSZAXibtnibZz1V2fCaOMI284nlDoTnQCkR8xx3McUNdY/0?from=appmsg",
+    "assets/fig/fig5-payload.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n2SuqXyAn1rogcj0fFo1whoqqaYHos5T8iaWGIFJuKGDNqxhic5icLbw1ibjLRpG4Pia5kqXZOeD5WFdZqES1pUjiakwoz4ibeibuMW3mU/0?from=appmsg",
+    "assets/result/fig8-asr.png": "http://mmbiz.qpic.cn/mmbiz_png/zsmWJLpU5n3XibWd77TQiaTqGvkRoriaDwXGhENUDic1GjiaAia7icyER2kPTNrCHnOLNHV2zM1hHc4mbBRcqMeWfNGRXOK5xMZlj4ttZldTxxFFa8/0?from=appmsg",
+    "assets/result/figA1-baseline.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n2wx8lcsN6BDib3aV9wgP7AGtSFpEMHoexibdohyuovuhzAC79sj64ib6bhdEaELXqIdric9NaPibHPsBMMtqXndnnP7iaUEyqP4ICpo/0?from=appmsg",
+    "assets/result/figA2-detected.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n3jPCnqCmF0x9tiaGVeaDwicjwiadiaX8eicVV4oSHmCaJtPTrVOqX4HpVu6KMV3eqPl5MaxQnRnlYkvWHI11zB7c2Qwm4MaggjxQhU/0?from=appmsg",
+    "assets/result/figD1-evasion.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n1Jgmm5Vz1CBIyUskcXzDMbWfvdB37HRRKAbz1VhN5rsvibia5b4rBaLJbJAsfVibPkPDiaJAByy4A2D1VLPSuuX7wutVVoyDXMEUU/0?from=appmsg",
+    "assets/fig/fig10-shield.png": "http://mmbiz.qpic.cn/sz_mmbiz_png/zsmWJLpU5n0LibkRicjZhcyWfyXv76sgMjZQcpYoojKTCZUNM4vJzJe3ib3o0zSJRh0Zqs1Qeztxvpbtr7lwzGalA8lWg0Bbgg03sXGoZ5FD4g/0?from=appmsg"
+  },
+  "thumb_media_id": "5sQcxeXfVDnkQKZe-gxCbQY6ZWKjy8aQZMMWUNWyypG-mtoA3D1Q16UbOlKJ5C9V",
+  "draft_media_id": "5sQcxeXfVDnkQKZe-gxCbVki1ZCMsD0LVrAioIzv66P6tGHQBwjfOHdwbGOueSY7"
+}
