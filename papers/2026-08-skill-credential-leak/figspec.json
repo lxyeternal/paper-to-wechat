@@ -58,9 +58,9 @@
     "page": 9,
     "bbox": [
       312,
-      92,
+      70,
       562,
-      210
+      212
     ],
     "out": "assets/result/fig4-channels.png",
     "dpi": 220
