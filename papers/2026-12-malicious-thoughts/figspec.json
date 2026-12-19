@@ -1,0 +1,79 @@
+[
+ {
+  "page": 1,
+  "bbox": [
+   100,
+   70,
+   512,
+   162
+  ],
+  "out": "assets/header.png",
+  "dpi": 240
+ },
+ {
+  "page": 2,
+  "bbox": [
+   100,
+   74,
+   512,
+   264
+  ],
+  "out": "assets/fig/fig1-circuit.png",
+  "dpi": 220
+ },
+ {
+  "page": 3,
+  "bbox": [
+   140,
+   106,
+   464,
+   250
+  ],
+  "out": "assets/result/table1-results.png",
+  "dpi": 220
+ },
+ {
+  "page": 9,
+  "bbox": [
+   100,
+   464,
+   512,
+   590
+  ],
+  "out": "assets/fig/fig4-tokens.png",
+  "dpi": 220
+ },
+ {
+  "page": 10,
+  "bbox": [
+   98,
+   272,
+   515,
+   366
+  ],
+  "out": "assets/fig/payload-exfil.png",
+  "dpi": 220
+ },
+ {
+  "page": 10,
+  "bbox": [
+   98,
+   448,
+   515,
+   557
+  ],
+  "out": "assets/result/traces-comply.png",
+  "dpi": 220
+ },
+ {
+  "page": 10,
+  "bbox": [
+   98,
+   620,
+   515,
+   682
+  ],
+  "out": "assets/result/traces-refuse.png",
+  "dpi": 220
+ }
+]
