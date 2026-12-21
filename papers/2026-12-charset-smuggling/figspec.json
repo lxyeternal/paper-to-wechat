@@ -1,9 +1,112 @@
 [
- {"page":1,"bbox":[55,100,557,224],"out":"assets/header.png","dpi":220},
- {"page":1,"bbox":[314,248,561,342],"out":"assets/fig/fig1-motivating.png","dpi":300},
- {"page":3,"bbox":[50,66,298,181],"out":"assets/fig/fig2-mojibake.png","dpi":300},
- {"page":20,"bbox":[50,72,298,132],"out":"assets/fig/fig8-code.png","dpi":300},
- {"page":9,"bbox":[54,85,296,188],"out":"assets/result/table3-av1.png","dpi":300},
- {"page":9,"bbox":[318,68,560,234],"out":"assets/result/fig5-av2.png","dpi":300},
- {"page":10,"bbox":[318,231,560,352],"out":"assets/result/table6-av3.png","dpi":300}
+ {
+  "page": 1,
+  "bbox": [
+   55,
+   100,
+   557,
+   224
+  ],
+  "out": "assets/header.png",
+  "dpi": 220
+ },
+ {
+  "page": 1,
+  "bbox": [
+   314,
+   248,
+   561,
+   342
+  ],
+  "out": "assets/fig/fig1-motivating.png",
+  "dpi": 300
+ },
+ {
+  "page": 3,
+  "bbox": [
+   50,
+   66,
+   298,
+   181
+  ],
+  "out": "assets/fig/fig2-mojibake.png",
+  "dpi": 300
+ },
+ {
+  "page": 20,
+  "bbox": [
+   50,
+   72,
+   298,
+   132
+  ],
+  "out": "assets/fig/fig8-code.png",
+  "dpi": 300
+ },
+ {
+  "page": 9,
+  "bbox": [
+   54,
+   85,
+   296,
+   188
+  ],
+  "out": "assets/result/table3-av1.png",
+  "dpi": 300
+ },
+ {
+  "page": 9,
+  "bbox": [
+   318,
+   68,
+   560,
+   234
+  ],
+  "out": "assets/result/fig5-av2.png",
+  "dpi": 300
+ },
+ {
+  "page": 10,
+  "bbox": [
+   318,
+   231,
+   560,
+   352
+  ],
+  "out": "assets/result/table6-av3.png",
+  "dpi": 300
+ },
+ {
+  "page": 4,
+  "bbox": [
+   322,
+   76,
+   552,
+   252
+  ],
+  "out": "assets/result/fig3-gbk-diff.png",
+  "dpi": 300
+ },
+ {
+  "page": 11,
+  "bbox": [
+   322,
+   92,
+   554,
+   243
+  ],
+  "out": "assets/result/table8-dsr.png",
+  "dpi": 300
+ },
+ {
+  "page": 12,
+  "bbox": [
+   322,
+   344,
+   554,
+   423
+  ],
+  "out": "assets/result/table9-e2e.png",
+  "dpi": 300
+ }
 ]
