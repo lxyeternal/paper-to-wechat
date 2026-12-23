@@ -1,0 +1,71 @@
+{
+ "conf": "NeurIPS 2026",
+ "label": "Agent 安全论文",
+ "count": "",
+ "sub": "",
+ "headers": [
+  "assets/headers/systems.png",
+  "assets/headers/litmus.png",
+  "assets/headers/soteria.png",
+  "assets/headers/abstain.png",
+  "assets/headers/judges.png",
+  "assets/headers/agenttom.png",
+  "assets/headers/norm.png",
+  "assets/headers/card-structure-vs-chaos-asymmetric-entropic-o.png",
+  "assets/headers/mecha.png"
+ ],
+ "xhs_title": "NeurIPS 2026 Agent 安全论文",
+ "xhs_pages": [
+  [
+   {
+    "img": "assets/headers/systems.png",
+    "tag": "oral",
+    "cap": "把模型当不可信组件，约束放到外面"
+   },
+   {
+    "img": "assets/headers/soteria.png",
+    "tag": "oral",
+    "cap": "先验证计划再动手，违规 0 次"
+   },
+   {
+    "img": "assets/headers/litmus.png",
+    "tag": "oral",
+    "cap": "嘴上拒绝，危险操作却已经执行"
+   }
+  ],
+  [
+   {
+    "img": "assets/headers/abstain.png",
+    "tag": "oral",
+    "cap": "该停手时，最好的模型也只有 59.5%"
+   },
+   {
+    "img": "assets/headers/agenttom.png",
+    "tag": "spotlight",
+    "cap": "推断意图，抓暗地里搞破坏的 Agent"
+   },
+   {
+    "img": "assets/headers/card-structure-vs-chaos-asymmetric-entropic-o.png",
+    "tag": "spotlight",
+    "cap": "看内部状态乱不乱，识别指令注入"
+   }
+  ],
+  [
+   {
+    "img": "assets/headers/judges.png",
+    "tag": "spotlight",
+    "cap": "规则换个写法，安全裁判就改判"
+   },
+   {
+    "img": "assets/headers/norm.png",
+    "tag": "spotlight",
+    "cap": "Agent 学会用假举报清除对手"
+   },
+   {
+    "img": "assets/headers/mecha.png",
+    "tag": "spotlight",
+    "cap": "商品文案越来越能影响 AI 的选择"
+   }
+  ]
+ ]
+}

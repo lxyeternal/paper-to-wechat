@@ -1,0 +1,96 @@
+id	decision	title
+138882	accept (poster)	GitInject: Real-World Prompt Injection Attacks in AI-Powered CI/CD Pipelines
+138911	accept (poster)	Task Success Is Not Enough: Side-effect-Aware Evaluation of Tool-Using Language Model Agents
+138933	accept (poster)	LPS-Bench: Benchmarking Safety Awareness of Computer-Use Agents in Long-Horizon Planning under Benign and Adversarial Scenarios
+138940	accept (poster)	LinuxArena: A Control Setting for AI Agents in Live Multi-Service Software Environments
+138980	accept (poster)	Colosseum: Auditing Collusion in Cooperative Multi-Agent Systems
+139033	accept (poster)	ORBIT: A Framework for Multi-Agent Safety and Security Evaluations
+139085	accept (poster)	SchemeArena: Factorized Stress Testing of Scheming in LLM Agents
+139127	accept (poster)	PurpleAudit: A Co-Evolutionary Auditing Framework for Task Hijacking in Multi-Agent Systems
+139153	accept (poster)	AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases
+139179	accept (poster)	MOSAIC-Bench: Measuring Compositional Vulnerability Induction in Coding Agents
+139201	accept (poster)	Attack Selection In Agentic AI Control Evaluations Meaningfully Decreases Safety
+139215	accept (spotlight)	Are LLM Safety Judges Policy-Invariant? A Three-Principle Stress-Test
+139257	accept (poster)	MetaPI: Constructing Prompt Injection Benchmarks from Any Agent Benchmarks
+139261	accept (poster)	Skill-Inject: Measuring Agent Vulnerability to Skill File Attacks
+139312	accept (poster)	POLAR-Bench: A Diagnostic Benchmark for Privacy-Utility Trade-offs in LLM Agents
+139377	accept (poster)	Adaptive Adversaries: A Multi-Turn, Multi-LLM Benchmark for LLM Agent Security
+139387	accept (poster)	MLLMs Fail to Refuse when Using Tools Agentically
+139455	accept (poster)	SudoBench: A Contextual Authorization Benchmark for LLM Agents
+139498	accept (poster)	ASPI: Seeking Ambiguity Clarification Amplifies Prompt Injection Vulnerability in LLM Agents
+139531	accept (poster)	MAD-Bench: How Do Multimodal Agents Deceive You?
+139557	accept (poster)	MemPoison: Uncovering Persistent Memory Threats and Structural Blind Spots in LLM Agents
+139558	accept (oral)	AgentAbstain: Do LLM Agents Know When Not to Act?
+139588	accept (poster)	Claw-Eval: Towards Trustworthy Evaluation of Autonomous Agents
+139624	accept (poster)	Instrumental Choices: Measuring the Propensity of LLM Agents to Pursue Instrumental Behaviors
+139642	accept (poster)	MPCI-Bench: A Benchmark for Multimodal Pairwise Contextual Integrity Privacy Evaluation of Language Model Agents
+139648	accept (poster)	OpenClawBench: Benchmarking Process-side Anomalies in Real-world Agent Execution Trajectories
+139661	accept (poster)	AM-Bench: A Unified Taxonomy and Evaluation Suite for Agentic Misalignment
+139690	accept (poster)	SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents
+139700	accept (poster)	MCPHunt: An Evaluation Framework for Cross-Boundary Data Propagation in Multi-Server MCP Agents
+139736	accept (poster)	Is Your LLM-as-a-Recommender Agent Trustable? LLMs' Recommendation is Easily Hacked by Biases (Preferences)
+139802	accept (poster)	RedPhys: An Extensible Red-Teaming Platform for Physical-World Models and Agents
+139815	accept (poster)	Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale
+140039	accept	Claude Coke: Prevent Automated Crime by Agents
+140097	accept	Position: A Safe LLM and a Safe Harness Do Not Make a Safe Agent
+140106	accept (oral)	Agent Security is a Systems Problem
+148145	accept (poster)	PROBE: Learning to Audit Policy Compliance in Tool-Using LLM Agents
+148176	accept (poster)	Inter-Agent Influence: Evaluating Persuasion, Deception and Coercion in Multi-Agent Systems
+148233	accept (poster)	PROACT-Agent: Progressive Runtime Oversight and Active Circuit-breaking for Real-Time Safety
+148601	accept (poster)	Inadvertent Context Leakage in Language Models
+148657	accept (poster)	Internal Safety Collapse in LLMs and Coding Agents
+149022	accept (poster)	To trust or not to trust: Attention-based Trust Management for LLM Multi-Agent Systems
+149491	accept (poster)	PAAC: Privacy-Aware Agentic Device-Cloud Collaboration
+149493	accept (poster)	The Web Doesn't Sit Still: Adversarial Self-Evolving Attacks on Search Agents
+149725	accept (poster)	It Takes Two: Complementary Self-Distillation for Contextual Integrity in LLMs
+149787	accept (poster)	FlowSteer: Prompt-Only Workflow Steering Exposes Planning-Time Vulnerabilities in Multi-Agent LLM Systems
+149905	accept (poster)	What to Remember, What to Reveal: Privacy-Aware Memory for Conversational Agents
+150200	accept (spotlight)	Structure vs. Chaos: Asymmetric Entropic Optimization for Enforcing Instruction Hierarchy
+150415	accept (oral)	LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments
+150501	accept (poster)	Untrusted Content Masking for Web Agents with Security Guarantees
+150659	accept (poster)	Stealth Apart, Harm Together: Skill Cascading Attacks on Skill-Based Agent Systems
+150737	accept (poster)	Breadcrumbing Search Agents: Per-Turn Scheming Over Long-Horizon Trajectories
+150879	accept (poster)	WURI: Watching Unfolding Risk in Agent Interactions
+150912	accept (poster)	Agentic Abstention: Do Agents Know When to Stop Instead of Act?
+150932	accept (poster)	CASPIAN: Online Detection and Attribution of Cascade Attacks in LLM Multi-Agent Systems via Cross-Channel Causal Monitoring
+151090	accept (spotlight)	Norm Enforcement for AI Agents: Robustly Shaping Behavior in Multi-Agent Systems
+151230	accept (poster)	FlowLeak: Coverage-Guided Extraction of Dynamic Workflows in LLM-Based Multi-Agent Systems
+151325	accept (poster)	Agent Meltdowns: The Road to Hell Is Paved with Helpful Agents
+151543	accept (poster)	Voluntary Servitude: Weaponized Safety Warning Mechanisms for Controlling AI Agents
+151576	accept (poster)	MemeEconomy : Do LLM Agents Trade Ethics for Survival?
+151652	accept (poster)	Youdunit: Single-Call Counterfactual Necessity in Multi-Agent LLM Systems
+152017	accept (poster)	Defense-as-Skill: Evolving Runtime Guard Skill for Skill-Augmented Agents
+152173	accept (spotlight)	Agent-ToM: Learning to Monitor Autonomous LLM Agents via Theory-of-Mind Reasoning
+152265	accept (poster)	Forensic Localization in LLM Multi-Agent Systems
+152273	accept (poster)	LiSA: Lifelong Safety Adaptation via Conservative Policy Induction
+152341	accept (poster)	Learning to Inject: Automated Prompt Injection via Reinforcement Learning
+152386	accept (poster)	Seeing Is Not Screening: Multimodal Hidden Instruction Attacks on Agent Skill Scanners
+152482	accept (poster)	Beyond Suspicious Steps: Delegation Trust in Long-Horizon Agents
+152602	accept (poster)	PROTEUS: A Self-Evolving Red Team with Surface Expansion for Agent Skill Ecosystems
+152688	accept (poster)	Corrupt plans, clean traces: Evading Chain-of-Thought Monitoring with Plan Injection
+152696	accept (poster)	Securing AI Agents with Information-Flow Control
+153307	accept (poster)	Asynchronous Agentic Poisoning
+153547	accept (poster)	Evaluating and Understanding Scheming Propensity in LLM Agents
+153624	accept (poster)	ChainForge: Tool-Chain Hijacking Attacks against LLM Agents via Execution-Grounded Tool Synthesis
+153652	accept (poster)	Subliminal Transfer of Unsafe Behaviors in AI Agent Distillation
+153761	accept (poster)	Alloy Agents Can Be More Dangerous Than Either Model Alone
+153882	accept (poster)	Safe Actions Can Form Unsafe Traces: Benchmarking and Shielding Compositional Emergent Risk in AI Agents
+153934	accept (poster)	Swarm Shepherd: Securing Multi-Agent Ecosystems Against Persistent Latent Compromise
+153984	accept (poster)	Harmless in Pieces, Harmful in Motion: Detecting Multi-Agent Jailbreaks
+154053	accept (poster)	AI Agents May Always Fall for Prompt Injections
+154113	accept (poster)	Agent MechSuits : Mechanistic Subspace Safety Steering for Multi-Turn CLI Agents
+154285	accept (poster)	Adversarially Attacking Symbolic Vocabulary Vulnerabilities In LLM Planners
+154450	accept (poster)	Known By Their Actions: Fingerprinting LLM Browser Agents via UI Traces
+154600	accept (poster)	Aligning AI Teams
+154927	accept (oral)	Soteria: Formally Verified Planning with Runtime Enforcement for Safe LLM Agents
+155047	accept (poster)	Training Deliberative Monitors for Black-Box Scheming Detection
+155114	accept (poster)	Forgetting is Not Always Bad: A Neuro-Inspired Memory Repair Mechanism for Poisoned LLM Agents
+155134	accept (poster)	CaMeLs Can Use Computers Too: System-level Security for Computer Use Agents
+155256	accept (poster)	Stress Testing Chain-of-Thought Monitoring Against Covert Misalignment
+155345	accept (poster)	Synthetic Web: Benchmarking Language Agents under Adversarial Search Ranking
+155551	accept (poster)	Coding with the Enemy: Can Human Developers Detect AI Agent Sabotage?
+155561	accept (poster)	The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems
+155746	accept (poster)	RIGOR: Risk-Gated Topology Adaptation for Robust LLM Multi-Agent Reasoning
+156000	accept (spotlight)	Mecha-nudges for Machines
+156018	accept (poster)	Language-Based Agent Control
+156048	accept (poster)	SecureClaw: Clawing Back Control of LLM Agents

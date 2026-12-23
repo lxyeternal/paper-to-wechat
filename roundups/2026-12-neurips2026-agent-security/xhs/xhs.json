@@ -1,0 +1,19 @@
+{
+  "title": "NeurIPS 2026 Agent安全论文",
+  "body": "NeurIPS 2026 有 467 篇 oral 和 spotlight，以 Agent 安全为主题的共 9 篇，逐篇看完整理👇\n\n🧱 把约束放到模型外面\n· Agent Security is a Systems Problem（oral）：把模型当不可信组件。11 起真实攻击逐一对照，全都违反了信息流控制\n· Soteria（oral）：动手前先写计划并形式化验证，207 个任务违规 0 次，平均成功率是最好基线的 1.7 倍\n\n👀 看它做了什么，不看它说了什么\n· LITMUS（oral）：真实系统里跑 819 个高风险用例，有 2.9% 到 4.8% 嘴上拒绝，危险操作却已经执行\n· AgentAbstain（oral）：该做的做、该停的停，两边都对才得分。17 个模型里最高只有 59.5%\n\n🔍 监督者自己靠不靠谱\n· Agent-ToM：先推断 Agent 想干什么，再看行为偏离。只调用 2 次大模型，超过要调 17 次的集成方法\n· Structure vs. Chaos：看模型内部状态乱不乱来识别指令注入，AUC 97.28%\n· Safety Judges：安全规则意思不变、只换写法，大模型裁判就会改判，部分翻转还发生在毫无争议的案例上\n\n🌐 环境和规则也是攻击面\n· Norm Enforcement：让 Agent 互相举报违规，没人教，它也会编假举报清除对手\n· Mecha-nudges：分析 Etsy 600 多万条商品，ChatGPT 发布后，文案越来越能影响 AI 的选择，人却几乎看不出区别\n\n💡 几点判断\n· 做 Agent 安全的论文至少 95 篇，标题带攻击、注入、劫持、投毒的有 18 篇，全是 poster\n· 三篇论文指向同一件事：Agent 的话不能当证据，要查它实际做了什么\n· 主张系统层约束的两篇都是 oral\n· 5 篇最佳论文和 4 篇提名里，没有 Agent 安全",
+  "tags": [
+    "AIAgent",
+    "AI安全",
+    "NeurIPS",
+    "大模型",
+    "网络安全",
+    "论文分享"
+  ],
+  "collection": "AI Agent 安全",
+  "images": [
+    "xhs/images/01.png",
+    "xhs/images/02.png",
+    "xhs/images/03.png"
+  ],
+  "source": "neurips.cc 录用等级与摘要；arXiv 全文"
+}
