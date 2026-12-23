@@ -1,0 +1,9 @@
+[
+ {"page":1,"bbox":[104,76,508,215],"out":"assets/header.png","dpi":220},
+ {"page":2,"bbox":[124,72,484,217],"out":"assets/fig/fig1-overview.png","dpi":300},
+ {"page":5,"bbox":[118,134,496,379],"out":"assets/fig/table1-honeypots.png","dpi":300},
+ {"page":5,"bbox":[104,432,302,481],"out":"assets/fig/fig3-aligned.png","dpi":300},
+ {"page":5,"bbox":[307,432,506,489],"out":"assets/fig/fig3-scheming.png","dpi":300},
+ {"page":6,"bbox":[162,187,454,300],"out":"assets/result/table2-rates.png","dpi":300},
+ {"page":8,"bbox":[106,70,506,267],"out":"assets/result/fig4-ablation.png","dpi":300}
+]
