@@ -1,0 +1,10 @@
+[
+ {"page":1,"bbox":[46,45,566,192],"out":"assets/header.png","dpi":220},
+ {"page":1,"bbox":[309,180,566,330],"out":"assets/fig/fig1-gap.png","dpi":400},
+ {"page":4,"bbox":[46,44,303,131],"out":"assets/result/tab1-audit.png","dpi":400},
+ {"page":4,"bbox":[46,140,303,280],"out":"assets/result/tab2-rules.png","dpi":400},
+ {"page":5,"bbox":[46,44,303,145],"out":"assets/result/tab3-lag.png","dpi":400},
+ {"page":6,"bbox":[46,44,303,281],"out":"assets/fig/fig3-diverge.png","dpi":400},
+ {"page":6,"bbox":[309,44,566,355],"out":"assets/fig/fig4-overview.png","dpi":400},
+ {"page":9,"bbox":[309,44,566,170],"out":"assets/result/tab5-compare.png","dpi":400}
+]
