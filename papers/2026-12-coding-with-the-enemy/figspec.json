@@ -1,0 +1,10 @@
+[
+ {"page":1,"bbox":[104,76,508,222.5],"out":"assets/header.png","dpi":220},
+ {"page":2,"bbox":[142,68,470,278],"out":"assets/fig/fig1-overview.png","dpi":300},
+ {"page":5,"bbox":[304,438,508,619],"out":"assets/result/fig2-ssr.png","dpi":400},
+ {"page":6,"bbox":[106,71,506,284],"out":"assets/result/fig3-failure.png","dpi":300},
+ {"page":9,"bbox":[136,74,478,209],"out":"assets/result/fig6-trust.png","dpi":300},
+ {"page":20,"bbox":[205,451,407,595],"out":"assets/fig/fig13-alert.png","dpi":300},
+ {"page":34,"bbox":[106,202,506,522],"out":"assets/fig/fig28-telemetry.png","dpi":300},
+ {"page":35,"bbox":[106,226,506,499],"out":"assets/fig/fig29-url.png","dpi":300}
+]
