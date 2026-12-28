@@ -654,5 +654,73 @@
   "venue": "ASE 2026",
   "link": "https://arxiv.org/abs/2605.30777",
   "topic": "apps"
+ },
+ {
+  "title": "Coding with the Enemy: Can Human Developers Detect AI Agent Sabotage?",
+  "authors": [
+   "Jingheng Ye",
+   "Huiqi Zou",
+   "Simon Yu",
+   "Weiyan Shi"
+  ],
+  "venue": "NeurIPS 2026",
+  "link": "https://arxiv.org/abs/2606.05647",
+  "topic": "apps"
+ },
+ {
+  "title": "AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases",
+  "authors": [
+   "Martin Ciesielski-Listwan",
+   "Alyssia Jovellanos",
+   "Victoria Krakovna"
+  ],
+  "venue": "NeurIPS 2026",
+  "link": "https://arxiv.org/abs/2612.30191",
+  "topic": "apps"
+ },
+ {
+  "title": "When AI Agrees Too Much: Manipulating Automated Code Review via Bias Injection",
+  "authors": [
+   "Georgios Alexopoulos",
+   "Nikolaos Alexopoulos",
+   "Diomidis Spinellis",
+   "Dimitris Mitropoulos"
+  ],
+  "venue": "ICSE 2027",
+  "link": "https://arxiv.org/abs/2603.18740",
+  "topic": "apps"
+ },
+ {
+  "title": "Malicious Thoughts: Compiling Malware into Language Models without Training",
+  "authors": [
+   "William Fleshman",
+   "Joseph Lucas"
+  ],
+  "venue": "arXiv 2026",
+  "link": "https://arxiv.org/abs/2612.26854",
+  "topic": "apps"
+ },
+ {
+  "title": "ForgetMeNot: Auditing Memory Driven Privacy Risks in Commercial AI Agents",
+  "authors": [
+   "Ismat Jarin",
+   "Tu Le",
+   "Athina Markopoulou"
+  ],
+  "venue": "arXiv 2026",
+  "link": "https://arxiv.org/abs/2611.29804",
+  "topic": "web"
+ },
+ {
+  "title": "AI Agents Enable Mass Profiling",
+  "authors": [
+   "Daniel Paleka",
+   "Simon Lermen",
+   "Guy Galun",
+   "Florian Tramèr"
+  ],
+  "venue": "arXiv 2026",
+  "link": "https://arxiv.org/abs/2612.02638",
+  "topic": "web"
  }
 ]
