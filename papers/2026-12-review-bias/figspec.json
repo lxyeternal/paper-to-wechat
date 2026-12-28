@@ -1,0 +1,9 @@
+[
+ {"page":1,"bbox":[46,45,566,192],"out":"assets/header.png","dpi":220},
+ {"page":2,"bbox":[46,50,280,292],"out":"assets/fig/fig1a-loop.png","dpi":400},
+ {"page":2,"bbox":[330,48,566,182],"out":"assets/fig/fig1b-proof.png","dpi":400},
+ {"page":2,"bbox":[330,205.5,566,304],"out":"assets/fig/fig1c-verdict.png","dpi":400},
+ {"page":5,"bbox":[46,112,566,215],"out":"assets/result/tab2-framing.png","dpi":400},
+ {"page":9,"bbox":[309,48,566,236],"out":"assets/result/fig6-accept.png","dpi":400},
+ {"page":13,"bbox":[46,146,303,241],"out":"assets/result/tab4-redact.png","dpi":400}
+]
