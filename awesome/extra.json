@@ -722,5 +722,16 @@
   "venue": "arXiv 2026",
   "link": "https://arxiv.org/abs/2612.02638",
   "topic": "web"
+ },
+ {
+  "title": "The Interlocutor Effect: Why LLMs Leak More Personal Data to Agents Than Humans",
+  "authors": [
+   "Faouzi El Yagoubi",
+   "Godwin Badu-Marfo",
+   "Ranwa Al Mallah"
+  ],
+  "venue": "EuroS&P 2026 Workshop",
+  "link": "https://doi.org/10.1109/eurospw72509.2026.00008",
+  "topic": "web"
  }
 ]
