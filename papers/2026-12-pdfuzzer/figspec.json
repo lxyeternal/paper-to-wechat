@@ -1,0 +1,11 @@
+[
+ {"page":1,"bbox":[60,78,552,334],"out":"assets/header.png","dpi":220},
+ {"page":5,"bbox":[58,81,574,242],"out":"assets/fig/fig1-overview.png","dpi":300},
+ {"page":4,"bbox":[316,690.8,561,711],"out":"assets/fig/list4a.png","dpi":300},
+ {"page":5,"bbox":[54,323,299,343],"out":"assets/fig/list4b.png","dpi":300},
+ {"page":10,"bbox":[58,81,556,222],"out":"assets/result/fig2-top.png","dpi":300},
+ {"page":10,"bbox":[58,221,556,361],"out":"assets/result/fig2-bottom.png","dpi":300},
+ {"page":11,"bbox":[68,138,544,434],"out":"assets/result/tab1-vulns.png","dpi":300},
+ {"page":11,"bbox":[345,474,531,648],"out":"assets/result/tab2-relations.png","dpi":300},
+ {"page":13,"bbox":[58,102,288,454],"out":"assets/result/tab4-ablation.png","dpi":300}
+]

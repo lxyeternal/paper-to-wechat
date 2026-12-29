@@ -6,7 +6,7 @@
 
 软件供应链安全 × AI Agent 安全｜S&P · CCS · USENIX Security · NDSS · ICSE · FSE
 
-![single papers](https://img.shields.io/badge/单篇解读-63-2B4EFF)
+![single papers](https://img.shields.io/badge/单篇解读-64-2B4EFF)
 ![roundups](https://img.shields.io/badge/会议盘点-18-E5383B)
 ![platforms](https://img.shields.io/badge/同步发布-公众号%20%7C%20小红书-07C160)
 ![driven by](https://img.shields.io/badge/driven%20by-Claude%20Code-D97706)
@@ -130,10 +130,11 @@
 </details>
 
 <details>
-<summary><b>📊 开源与安全测量</b>（10 篇）</summary>
+<summary><b>📊 开源与安全测量</b>（11 篇）</summary>
 
 | 时间 | 会议 | 论文 | 看点 | 解读 |
 |---|---|---|---|---|
+| 2026-12 | ACM CCS 2026 | [From Documentation to Zero-day Vulnerabilities: LLM-Driven Fuzzing of JavaScript Engines in PDF Readers](https://arxiv.org/abs/2608.06641) | 三款阅读器31个0day · 11个可能执行任意代码 · 同类工具最多找到6个 | [原稿](papers/2026-12-pdfuzzer/article.md) |
 | 2026-11 | IEEE TIFS 2026 | [CyberSploit: A Large-Scale Multi-Source Vulnerability PoC Dataset](https://dangwenjing.github.io/Cybersploit) | 六成PoC没有CVE编号 · 跨源补全可复现翻三倍 · 重放PoC查出122个漏修 | [原稿](papers/2026-11-cybersploit/article.md) |
 | 2026-10 | NDSS 2026 🏆 | [One Email, Many Faces: A Deep Dive into Identity Confusion in Email Aliases](https://dx.doi.org/10.14722/ndss.2026.230148) | 获当年最佳论文奖 · 没有平台能挡住全部别名 · 一个邮箱刷出139个账号 | [原稿](papers/2026-10-email-alias/article.md) |
 | 2026-08 | ASE 2026 | [Benchmarking Automated Security Patch Backporting: How Far Are We?](https://arxiv.org/abs/2608.17671) | 1234例补丁回移基准 · 跨调用链改动是死穴 · 难补丁成功率跌到24% | [原稿](papers/2026-08-porting-benchmark/article.md) |
