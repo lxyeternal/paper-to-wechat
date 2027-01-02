@@ -733,5 +733,17 @@
   "venue": "EuroS&P 2026 Workshop",
   "link": "https://doi.org/10.1109/eurospw72509.2026.00008",
   "topic": "web"
+ },
+ {
+  "title": "Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools",
+  "authors": [
+   "Mingming Zha",
+   "Ying Li",
+   "Yuan Tian",
+   "XiaoFeng Wang"
+  ],
+  "venue": "ICSE 2027",
+  "link": "https://arxiv.org/abs/2611.36552",
+  "topic": "tools"
  }
 ]
