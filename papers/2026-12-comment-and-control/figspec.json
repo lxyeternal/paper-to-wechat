@@ -1,0 +1,7 @@
+[
+ {"page":1,"bbox":[48,78,564,258],"out":"assets/header.png","dpi":220},
+ {"page":5,"bbox":[54,82,558,186],"out":"assets/fig/fig2a-invisible.png","dpi":330},
+ {"page":5,"bbox":[54,198,558,318],"out":"assets/fig/fig2b-toctou.png","dpi":330},
+ {"page":12,"bbox":[52,119,562,402],"out":"assets/result/tab2-zeroday.png","dpi":300},
+ {"page":14,"bbox":[52,130,562,242],"out":"assets/result/tab3-baseline.png","dpi":300}
+]
