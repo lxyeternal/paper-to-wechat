@@ -1,0 +1,10 @@
+[
+ {"page":1,"bbox":[48,92,564,208],"out":"assets/header.png","dpi":220},
+ {"page":3,"bbox":[58,66,550,286],"out":"assets/fig/fig1-chain.png","dpi":300},
+ {"page":5,"bbox":[54,67,297,200],"out":"assets/fig/fig2-updates.png","dpi":330},
+ {"page":10,"bbox":[64,66,290,178],"out":"assets/result/fig6a-cif.png","dpi":360},
+ {"page":10,"bbox":[325,66,545,178],"out":"assets/result/fig6b-depth.png","dpi":360},
+ {"page":11,"bbox":[52,598,299,688],"out":"assets/result/tab1-hr.png","dpi":330},
+ {"page":12,"bbox":[52,78,299,144],"out":"assets/result/tab2-unofficial.png","dpi":330},
+ {"page":17,"bbox":[325,178,548,278],"out":"assets/result/tab5-causes.png","dpi":330}
+]
