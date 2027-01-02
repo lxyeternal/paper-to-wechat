@@ -1,0 +1,8 @@
+[
+ {"page":1,"bbox":[48,52,564,190],"out":"assets/header.png","dpi":220},
+ {"page":1,"bbox":[330,208,550,318],"out":"assets/fig/fig1-chain.png","dpi":300},
+ {"page":5,"bbox":[116,48,500,163],"out":"assets/fig/fig2-arch.png","dpi":300},
+ {"page":7,"bbox":[317,82,558,161],"out":"assets/result/tab1-baseline.png","dpi":300},
+ {"page":8,"bbox":[49,226,300,298],"out":"assets/result/tab3-ablation.png","dpi":300},
+ {"page":9,"bbox":[47,83,302,167],"out":"assets/result/tab5-category.png","dpi":300}
+]
